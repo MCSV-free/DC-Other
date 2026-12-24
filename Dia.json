@@ -1,0 +1,586 @@
+{
+  "Mon": "Địa lí 12 — Ôn tập cuối HKI",
+  "QA": [
+    {
+      "type": "multiple_choice",
+      "Q": "Phát biểu nào sau đây đúng về dân cư nước ta hiện nay?",
+      "A": "Quy mô nhỏ, tăng chậm.",
+      "B": "Cơ cấu dân số ít thay đổi.",
+      "C": "Đông dân, nhiều dân tộc.",
+      "D": "Số lượng luôn cố định.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Dân số nước ta hiện nay có",
+      "A": "tỉ lệ nhóm tuổi 0-14 tăng nhanh.",
+      "B": "quy mô lớn và vẫn tiếp tục tăng.",
+      "C": "số người ở nông thôn ít hơn thành thị.",
+      "D": "trình độ học vấn đều giữa các vùng.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu dân số ở nước ta có đặc điểm nào sau đây?",
+      "A": "Tỉ trọng dân số nhóm 0-14 tuổi có xu hướng tăng nhanh.",
+      "B": "Nhiều dân tộc, trong đó tỉ lệ lớn nhất là dân tộc Kinh.",
+      "C": "Trình độ học vấn của người dân đồng đều giữa các vùng.",
+      "D": "Tình trạng mất cân bằng giới tính diễn ra nghiêm trọng.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu dân số theo tuổi nước ta có đặc điểm nào sau đây?",
+      "A": "Nhóm tuổi từ 15 – 64 chiếm tỉ trọng cao nhất.",
+      "B": "Tỉ trọng nhóm từ 0 -14 tuổi có xu hướng tăng.",
+      "C": "Nhóm từ 0 – 14 tuổi chiếm tỉ trọng luôn nhỏ nhất.",
+      "D": "Tỉ trọng nhóm trên 65 tuổi có xu hướng giảm.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Phát biểu nào sau đây đúng với đô thị hóa ở nước ta hiện nay?",
+      "A": "Số dân thành thị nhiều hơn số dân nông thôn.",
+      "B": "Xây dựng nhiều đô thị thông minh ở miền núi.",
+      "C": "Tỉ lệ dân thành thị khác nhau giữa các vùng.",
+      "D": "Tỉ lệ dân thành thị ở mức rất cao trên thế giới.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đặc điểm đô thị hóa ở nước ta hiện nay là",
+      "A": "đô thị hoá gắn với công nghiệp hoá.",
+      "B": "các đô thị chỉ có chức năng hành chính.",
+      "C": "trình độ đô thị hoá các vùng giống nhau.",
+      "D": "số dân ở đô thị lớn hơn nông thôn.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tỉ lệ dân thành thị nước ta hiện nay",
+      "A": "không có sự thay đổi qua các năm.",
+      "B": "gia tăng đều nhau ở khắp các vùng.",
+      "C": "còn thấp so với thế giới và khu vực.",
+      "D": "lớn hơn rất nhiều so với nông thôn.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đô thị hóa ở nước ta có đặc điểm nào sau đây?",
+      "A": "Đô thị hóa diễn ra chủ yếu ở vùng ven biển.",
+      "B": "Số dân thành thị và tỉ lệ dân thành thị tăng.",
+      "C": "Đô thị hóa chưa gắn với công nghiệp hóa.",
+      "D": "Đô thị bắt đầu xuất hiện từ giữa thế kỉ XI.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu lao động theo các ngành kinh tế của nước ta thay đổi chủ yếu do",
+      "A": "phát triển kinh tế thị trường, hội nhập kinh tế.",
+      "B": "đô thị hóa, phát triển mạnh hoạt động dịch vụ.",
+      "C": "công nghiệp hóa, chuyển dịch cơ cấu kinh tế.",
+      "D": "hiện đại hóa, thu hút nguồn đầu tư nước ngoài.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu lao động theo thành phần kinh tế nước ta hiện nay có nhiều thay đổi chủ yếu do",
+      "A": "chuyển dịch cơ cấu ngành kinh tế.",
+      "B": "tăng cường quá trình hiện đại hóa.",
+      "C": "phát triển nhanh kinh tế thị trường.",
+      "D": "thúc đẩy quá trình công nghiệp hóa.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lao động phổ thông ở thành thị nước ta hiện nay",
+      "A": "tạo động lực cho sự phát triển.",
+      "B": "tạo hấp dẫn đầu tư nước ngoài.",
+      "C": "khó đáp ứng yêu cầu việc làm.",
+      "D": "là lực lượng sản xuất tốt nhất.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nhân tố chủ yếu tạo việc làm cho lao động nước ta hiện nay là",
+      "A": "chuyển dịch cơ cấu ngành kinh tế, nâng cao trình độ người lao động.",
+      "B": "sự phát triển của các ngành kinh tế, đa dạng hoá loại hình sản xuất.",
+      "C": "việc đẩy mạnh quá trình đô thị hoá, đẩy mạnh hiện đại hoá sản xuất.",
+      "D": "tăng năng suất lao động xã hội, sử dụng nhiều phương tiện tự động.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tác động lớn nhất của đô thị hóa đến xã hội nước ta là",
+      "A": "xuất khẩu hàng hóa thu ngoại tệ.",
+      "B": "tạo nhiều việc làm cho lao động.",
+      "C": "thúc đẩy chuyển dịch cơ cấu kinh tế.",
+      "D": "thu hút nguồn vốn đầu tư nước ngoài.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Các đô thị nước ta thu hút được nhiều nguồn đầu tư chủ yếu do",
+      "A": "dân đông, mức sống cao, nhu cầu tiêu thụ lớn.",
+      "B": "đông dân, nhiều lao động kĩ thuật, hạ tầng tốt.",
+      "C": "giao thông thuận lợi, có khả năng liên kết cao.",
+      "D": "thị trường rộng, dân trí cao, sản xuất đa dạng.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đô thị hóa có tác động tích cực nào sau đây đối với lao động ở nước ta?",
+      "A": "Cải thiện chất lượng cuộc sống, tăng cường xuất khẩu lao động.",
+      "B": "Thay đổi cơ cấu dân số, thu hút nhiều lao động vào các đô thị.",
+      "C": "Tăng số lượng lao động thành thị, mở rộng thị trường tiêu thụ.",
+      "D": "Giảm áp lực việc làm nông thôn, nâng cao chất lượng lao động.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ý nghĩa chủ yếu của việc chuyển dịch cơ cấu ngành kinh tế nước ta là",
+      "A": "thúc đẩy tăng trưởng kinh tế.",
+      "B": "khai thác hiệu quả tài nguyên.",
+      "C": "sử dụng hợp lí nguồn lao động.",
+      "D": "tăng cường hội nhập quốc tế.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ý nghĩa của chuyển dịch cơ cấu kinh tế ở nước ta là",
+      "A": "thúc đẩy tăng trưởng kinh tế, phát triển bền vững.",
+      "B": "góp phần tăng cường cơ sở vật chất của nền kinh tế.",
+      "C": "đẩy mạnh hội nhập tổ chức thương mại Thế giới.",
+      "D": "giảm mối liên kết giữa các ngành, các địa phương.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu kinh tế theo thành phần của nước ta hiện nay",
+      "A": "thay đổi phù hợp với xu thế hội nhập.",
+      "B": "chỉ tập trung vào kinh tế Nhà nước.",
+      "C": "kinh tế tư nhân đóng vai trò chủ đạo.",
+      "D": "tỉ trọng vốn đầu tư nước ngoài giảm.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Sự chuyển dịch cơ cấu kinh tế theo lãnh thổ ở nước ta có biểu hiện nào sau đây?",
+      "A": "Ngành công nghiệp và xây dựng tăng tỉ trọng.",
+      "B": "Xuất hiện nhiều khu công nghiệp quy mô lớn.",
+      "C": "Nhà nước quản lí các ngành kinh tế then chốt.",
+      "D": "Ngành nông - lâm - ngư nghiệp giảm tỉ trọng.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Vùng nào sau đây ở nước ta có sản lượng khai thác thủy sản lớn nhất?",
+      "A": "Đồng bằng sông Cửu Long.",
+      "B": "Duyên hải Nam Trung Bộ và Tây Nguyên.",
+      "C": "Bắc Trung Bộ.",
+      "D": "Đông Nam Bộ.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ở nước ta cây chè trồng nhiều nhất ở vùng nào sau đây?",
+      "A": "Duyên hải Nam Trung Bộ và Tây Nguyên.",
+      "B": "Trung du và miền núi phía Bắc.",
+      "C": "Đông Nam Bộ.",
+      "D": "Bắc Trung Bộ.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Vùng nào sau đây ở nước ta nuôi nhiều bò nhất?",
+      "A": "Duyên hải Nam Trung Bộ và Tây Nguyên.",
+      "B": "Trung du và miền núi phía Bắc.",
+      "C": "Đông Nam Bộ.",
+      "D": "Bắc Trung Bộ.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu ngành nông nghiệp nước ta có đặc điểm",
+      "A": "tăng sản phẩm có chất lượng thấp.",
+      "B": "tăng tỉ trọng dịch vụ nông nghiệp.",
+      "C": "phát triển theo hướng quảng canh.",
+      "D": "giảm tỉ trọng nuôi trồng thủy sản.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ cấu ngành nông nghiệp nước ta có đặc điểm",
+      "A": "giảm tỉ trọng ngành chăn nuôi.",
+      "B": "tăng tỉ trọng ngành trồng trọt.",
+      "C": "giảm tỉ trọng nuôi trồng thủy sản.",
+      "D": "tỉ trọng ngành trồng trọt cao nhất.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Các cây trồng nào sau đây ở nước ta là cây công nghiệp hàng năm?",
+      "A": "Mía, đậu tương.",
+      "B": "Điều, bông.",
+      "C": "Lạc, hồ tiêu.",
+      "D": "Chè, cà phê.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Các cây trồng nào sau đây ở nước ta là cây công nghiệp lâu năm?",
+      "A": "Dâu tằm, lạc.",
+      "B": "Bông, hồ tiêu.",
+      "C": "Cà phê, cao su.",
+      "D": "Mía, đậu tương.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Các hoạt động chính của ngành lâm nghiệp nước ta hiện nay bao gồm",
+      "A": "khai thác, chế biến và trồng rừng.",
+      "B": "nuôi tôm và đánh bắt cá xa bờ.",
+      "C": "trồng cây lúa và các loại rau màu.",
+      "D": "chăn nuôi gia súc lớn và gia cầm.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lượng nhiệt, ẩm dồi dào của khí hậu nước ta đã tạo thuận lợi nào sau đây cho phát triển nông nghiệp?",
+      "A": "Hình thành các vùng chuyên canh.",
+      "B": "Phát triển các loại cây cận nhiệt.",
+      "C": "Sự phân hóa mùa vụ giữa các vùng.",
+      "D": "Khả năng tăng vụ, tăng năng suất.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đặc điểm địa hình và đất ở khu vực đồi núi của nước ta thuận lợi nhất cho phát triển",
+      "A": "cây lương thực, thực phẩm.",
+      "B": "chuyên canh cây rau đậu.",
+      "C": "các loại hoa, cây cảnh.",
+      "D": "cây công nghiệp lâu năm.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Khó khăn lớn nhất của nước ta về sản xuất cây công nghiệp lâu năm là",
+      "A": "đất đai bị xâm thực, xói mòn mạnh.",
+      "B": "mạng lưới cơ sở chế biến còn thưa thớt.",
+      "C": "thị trường thế giới có nhiều biến động.",
+      "D": "thời tiết, khí hậu biến đổi thất thường.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Hiện nay ở nước ta cây rau đậu phát triển theo hướng sản xuất hàng hóa chủ yếu do nguyên nhân nào sau đây?",
+      "A": "Điều kiện tự nhiên thuận lợi.",
+      "B": "Nhu cầu của thị trường tăng.",
+      "C": "Dịch vụ vận chuyển hiện đại.",
+      "D": "Công nghiệp chế biến phát triển.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thuận lợi về tự nhiên đối với hoạt động lâm sinh ở nước ta là",
+      "A": "đã ứng dụng các tiến bộ khoa học – công nghệ.",
+      "B": "diện tích rừng trồng tăng, thị trường mở rộng.",
+      "C": "trong rừng có nhiều loại lâm sản có giá trị.",
+      "D": "nền nhiệt độ cao, lượng mưa và độ ẩm lớn.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thuận lợi về tự nhiên đối với hoạt động lâm sinh ở nước ta là",
+      "A": "địa hình chủ yếu là đồi núi, đất feralit đa dạng.",
+      "B": "người dân có nhiều kinh nghiệm về trồng rừng.",
+      "C": "có nhiều loại gỗ quý và lâm sản có giá trị.",
+      "D": "đẩy mạnh hoạt động trồng rừng, bảo vệ rừng.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thuận lợi chủ yếu của nước ta để phát triển nuôi trồng thủy sản nước ngọt là",
+      "A": "diện tích mặt nước trong nội địa lớn.",
+      "B": "nhiều bãi triều rộng và đầm phá.",
+      "C": "có các vịnh biển và đảo ở ven bờ.",
+      "D": "nhiều cửa sông và rừng ngập mặn.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thuận lợi chủ yếu về tự nhiên để phát triển nuôi trồng thủy sản nước lợ ở nước ta là",
+      "A": "nhiều bãi triều, đầm phá ven biển.",
+      "B": "các ngư trường trọng điểm xa bờ.",
+      "C": "vùng đặc quyền kinh tế rộng lớn.",
+      "D": "mật độ sông suối, kênh rạch lớn.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Hoạt động nuôi trồng thủy sản của nước ta hiện nay",
+      "A": "các vùng nước ngọt chủ yếu nuôi tôm.",
+      "B": "sản lượng nuôi trồng ngày càng giảm.",
+      "C": "chưa đa dạng về đối tượng nuôi trồng.",
+      "D": "chịu sự chi phối của nhân tố thị trường.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Hình thức trang trại mang lại hiệu quả cao trong cơ chế thị trường chủ yếu vì",
+      "A": "sử dụng hoàn toàn lao động gia đình.",
+      "B": "tổ chức sản xuất hàng hoá quy mô lớn.",
+      "C": "chỉ tập trung trồng cây lương thực.",
+      "D": "phụ thuộc hoàn toàn vào tự nhiên.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Khu nông nghiệp công nghệ cao đóng vai trò hạt nhân phát triển chủ yếu nhờ",
+      "A": "mở rộng diện tích canh tác truyền thống.",
+      "B": "thu hút nhiều lao động thủ công phổ thông.",
+      "C": "ứng dụng công nghệ cao và tạo chuỗi giá trị.",
+      "D": "giảm bớt liên kết với doanh nghiệp chế biến.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Vùng chuyên canh giúp nâng cao hiệu quả sản xuất nông nghiệp chủ yếu do",
+      "A": "tách rời sản xuất với công nghiệp chế biến.",
+      "B": "thu hẹp quy mô áp dụng tiến bộ kĩ thuật.",
+      "C": "hạn chế chuyên môn hoá lực lượng lao động.",
+      "D": "phát huy lợi thế sinh thái và kinh tế - xã hội.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Các khu nông nghiệp công nghệ cao phân bố chủ yếu ở Hà Nội, TP. Hồ Chí Minh, Cần Thơ là do",
+      "A": "thuận lợi về hạ tầng, khoa học và thị trường.",
+      "B": "có quỹ đất nông nghiệp rộng lớn nhất cả nước.",
+      "C": "khí hậu lạnh quanh năm phù hợp cây ôn đới.",
+      "D": "mật độ dân cư thưa thớt và ít đô thị hoá.",
+      "True": "A"
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho bảng số liệu:<br><i>[Hình: bảng cơ cấu lao động có việc làm theo trình độ chuyên môn kĩ thuật (%) năm 2010 và 2024: đã qua đào tạo 14,6 và 28,4; chưa qua đào tạo 85,4 và 71,6]</i>",
+      "questions": [
+        {
+          "text": "Tỉ lệ lao động có việc làm đã qua đào tạo có xu hướng giảm.",
+          "correct": false
+        },
+        {
+          "text": "Tỉ lệ lao động có việc làm chưa qua đào tạo luôn cao hơn tỉ lệ đã qua đào tạo.",
+          "correct": true
+        },
+        {
+          "text": "Chất lượng lao động ngày càng tăng chủ yếu nhờ những thành tựu phát triển giáo dục – đào tạo.",
+          "correct": true
+        },
+        {
+          "text": "Biểu đồ thích hợp thể hiện cơ cấu lao động có việc làm phân theo trình độ chuyên môn kĩ thuật của nước ta năm 2010 và năm 2024 là biểu đồ cột, tròn.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho bảng số liệu:<br><i>[Hình: bảng tỷ lệ thất nghiệp (%) giai đoạn 2019–2024: thành thị 3,10; 4,33; 2,53 và nông thôn 1,74; 2,50; 2,04]</i>",
+      "questions": [
+        {
+          "text": "Tỷ lệ thất nghiệp ở nông thôn nước ta luôn cao hơn thành thị.",
+          "correct": false
+        },
+        {
+          "text": "Tỷ lệ thất nghiệp ở thành thị giảm nhưng không liên tục.",
+          "correct": true
+        },
+        {
+          "text": "Thất nghiệp ở thành thị biến động mạnh hơn nông thôn do sự khác nhau về quy mô dân số.",
+          "correct": false
+        },
+        {
+          "text": "Biểu đồ thích hợp nhất thể hiện cơ cấu lao động có việc làm phân theo trình độ chuyên môn kĩ thuật của nước ta năm 2010 và năm 2024 là biểu đồ cột.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho thông tin sau: Sản lượng khai thác gỗ rừng trồng tăng, khai thác rừng tự nhiên được quản lí chặt chẽ theo hướng bền vững. Năm 2024, sản lượng gỗ khai thác của nước ta đạt 23968,3 nghìn m3. Các sản phẩm chế biến gỗ quan trọng nhất là gỗ tròn, gỗ xẻ, ván sàn, đồ gỗ, gỗ lạng, gỗ giấy và gỗ dán.",
+      "questions": [
+        {
+          "text": "Hoạt động khai thác lâm sản của nước ta diễn ra chủ yếu ở vùng núi.",
+          "correct": true
+        },
+        {
+          "text": "Sản phẩm của ngành khai thác lâm sản nước ta rất phong phú, trong đó chủ yếu là gỗ.",
+          "correct": true
+        },
+        {
+          "text": "Năng suất của ngành chế biến lâm sản ngày càng tăng do việc trồng rừng được chú trọng.",
+          "correct": true
+        },
+        {
+          "text": "Các xí nghiệp chế biến gỗ của nước ta tập trung nhiều ở Nam Trung Bộ và Bắc Trung Bộ do có nguồn vốn đầu tư lớn nhất cả nước.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho thông tin sau: Hoạt động trồng rừng được quan tâm đẩy mạnh, diện tích rừng trồng mới tập trung ngày càng tăng. Trung bình mỗi năm, nước ta trồng mới khoảng 200 nghìn ha rừng tập trung.",
+      "questions": [
+        {
+          "text": "Rừng trồng nước ta chủ yếu là rừng làm nguyên liệu giấy, rừng gỗ trụ mỏ, rừng thông nhựa, rừng phòng hộ...",
+          "correct": true
+        },
+        {
+          "text": "Vùng có diện tích rừng trồng hiện nay tăng lên chủ yếu do chính sách của Nhà nước.",
+          "correct": true
+        },
+        {
+          "text": "Vùng có diện tích rừng trồng lớn nhất nước ta hiện nay Duyên hải Nam Trung Bộ và Tây Nguyên.",
+          "correct": false
+        },
+        {
+          "text": "Biện pháp chủ yếu nhằm tăng diện tích rừng trồng ở nước ta là giao đất giao rừng cho người dân.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho thông tin sau: Nước ta có nhiều điều kiện thuận lợi cho việc khai thác và nuôi trồng thủy sản. Vùng biển với hơn 2000 loài cá, nhiều loài giáp xác, thân mềm và rong biển, trong đó có nhiều loài có giá trị kinh tế cao; vùng ven biển có nhiều vụng, vịnh, đầm phá, cửa sông. Giá trị sản xuất cũng như sản lượng thủy sản ngày càng có xu hướng tăng, trong đó nuôi trồng thủy sản chiếm hơn 50% sản lượng toàn ngành.",
+      "questions": [
+        {
+          "text": "Sản lượng khai thác thủy sản lớn hơn sản lượng nuôi trồng thủy sản.",
+          "correct": false
+        },
+        {
+          "text": "Sản lượng thủy sản nuôi trồng ngày càng tăng chủ yếu do đã kiểm soát dịch bệnh, tăng nhanh diện tích nuôi trồng và phổ biến hình thức nuôi theo phương pháp công nghiệp.",
+          "correct": true
+        },
+        {
+          "text": "Vùng biển nước ta có nguồn lợi hải sản khá phong phú, đa dạng, nhiều ngư trường.",
+          "correct": true
+        },
+        {
+          "text": "Sản lượng thủy sản khai thác tăng do sử dụng phần lớn phương tiện hiện đại, tập trung khai thác nội địa và ven bờ.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho thông tin sau: Nước ta có nhiều điều kiện thuận lợi để phát triển thuỷ sản. Giá trị sản xuất ngành thuỷ sản tăng liên tục. Nuôi trồng thuỷ sản chiếm tỉ trọng ngày càng cao trong cơ cấu sản lượng và giá trị sản xuất của ngành thuỷ sản. Sản lượng khai thác thuỷ sản tăng. Diện tích nuôi trồng tăng, đối tượng nuôi trồng ngày càng đa dạng, đã áp dụng nhiều mô hình nuôi trồng tiên tiến. Sản lượng và chất lượng nuôi trồng tăng nhanh.",
+      "questions": [
+        {
+          "text": "Hoạt động đánh bắt xa bờ ngày càng được đẩy mạnh.",
+          "correct": true
+        },
+        {
+          "text": "Nước ta có nhiều điều kiện thuận lợi cho hoạt động khai thác thủy sản như: diện tích mặt nước ao, hồ lớn, nguồn lợi hải sản phong phú.",
+          "correct": false
+        },
+        {
+          "text": "Ở nước ta, sản lượng thuỷ sản nuôi trồng tăng nhanh hơn sản lượng thuỷ sản khai thác.",
+          "correct": true
+        },
+        {
+          "text": "Giải pháp chủ yếu để nâng cao năng suất nuôi trồng là mở rộng diện tích, phát triển công nghiệp chế biến, đẩy mạnh xuất khẩu.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho thông tin sau: Trong thời gian qua, những tiến bộ khoa học - công nghệ đã được áp dụng vào tất cả các hoạt động của ngành lâm nghiệp như công nghệ sinh học và giống cây rừng, công nghệ chế biến lâm sản, trồng rừng, công nghệ điều tra, giám sát và quản lí cơ sở dữ liệu về tài nguyên rừng.",
+      "questions": [
+        {
+          "text": "Ngành lâm nghiệp của nước ta gồm hoạt động lâm sinh, khai thác và chế biến lâm sản.",
+          "correct": true
+        },
+        {
+          "text": "Việc áp dụng khoa học kĩ thuật và công nghệ mới góp phần nâng cao giá thành của ngành lâm sinh.",
+          "correct": false
+        },
+        {
+          "text": "Hoạt động lâm nghiệp mang lại ý nghĩa sinh thái chủ yếu là bảo vệ môi trường, phòng chống thiên tai.",
+          "correct": true
+        },
+        {
+          "text": "Vai trò quan trọng của tài nguyên rừng đối với hoạt động nông nghiệp là điều hòa dòng chảy, giữ mực nước ngầm cung cấp cho tưới tiêu.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Cho thông tin sau: Sản phẩm thuỷ sản ngày càng đáp ứng yêu cầu về an toàn thực phẩm, truy xuất nguồn gốc và các tiêu chuẩn quốc tế. Nhiều sản phẩm thuỷ sản nuôi trồng đã qua chế biến của nước ta được xuất khẩu đến các thị trường lớn trên thế giới như Hoa Kỳ, EU, Nhật Bản,...",
+      "questions": [
+        {
+          "text": "Ngành nuôi trồng thủy sản đã tạo ra nhiều mặt hàng xuất khẩu, trong đó quan trọng là tôm.",
+          "correct": true
+        },
+        {
+          "text": "Đối tượng nuôi trồng được đa dạng hóa, sản phẩm ngày càng đáp ứng yêu cầu về an toàn thực phẩm, truy xuất nguồn gốc…",
+          "correct": true
+        },
+        {
+          "text": "Việc mở rộng thị trường xuất khẩu thủy sản giúp ổn định sản xuất, phát huy lợi thế, nâng cao hiệu quả kinh tế.",
+          "correct": true
+        },
+        {
+          "text": "Vùng Đồng bằng sông Hồng có hoạt động thủy sản cả khai thác và nuôi trồng phát triển nhất cả nước do có nhiều điều kiện thuận lợi về tự nhiên và kinh tế - xã hội.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "short_answer",
+      "Q": "Năm 2024, số dân nước ta là 101,3 triệu người, số dân thành thị là 40,0 triệu người. Hãy cho biết năm 2024, tỉ lệ dân thành thị nước ta là bao nhiêu %? (làm tròn kết quả đến một chữ số thập phân)",
+      "correctAnswer": "39,5"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Năm 2021, dân số thành thị của nước ta là 36,6 triệu người và dân số nông thôn là 61,9 triệu người. Hãy cho biết tỉ lệ dân nông thôn của nước ta năm 2021 là bao nhiêu phần trăm? (làm tròn kết quả đến một chữ số thập phân)",
+      "correctAnswer": "62,8"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Năm 2023, nước ta có tổng diện tích lúa là 7119,3 nghìn ha, sản lượng lúa đạt được là 43497,7 nghìn tấn. Hãy cho biết năng suất lúa của nước ta năm 2023 là bao nhiêu tạ/ha (làm tròn kết quả đến một chữ số thập phân).",
+      "correctAnswer": "61,1"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Năm 2022, diện tích gieo trồng ngô của nước ta là 887,2 nghìn ha, năng suất ngô là 49,9 tạ/ha. Hãy cho biết sản lượng ngô của nước ta là bao nhiêu nghìn tấn (làm tròn kết quả đến hàng đơn vị).",
+      "correctAnswer": "4427"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Cho bảng số liệu:<br><i>[Hình: bảng diện tích gieo trồng (nghìn ha) và sản lượng lúa (nghìn tấn) năm 2013: 7 902,5 và 44 039,1; năm 2023: 7 119,3 và 43 497,7]</i><br>Căn cứ vào bảng số liệu trên, hãy cho biết năng suất lúa của nước ta năm 2023 so với năm 2013 tăng thêm bao nhiêu tạ/ha? (làm tròn kết quả đến hai chữ số thập phân).",
+      "correctAnswer": "5,37"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Cho bảng số liệu:<br><i>[Hình: bảng diện tích cây công nghiệp lâu năm (nghìn ha): năm 2010: 2010,5; năm 2015: 2154,5; năm 2020: 2185,8; năm 2021: 2204,9]</i><br>Căn cứ vào bảng số liệu trên, hãy cho biết tốc độ tăng trưởng diện tích cây công nghiệp lâu năm của nước ta năm 2021 so với năm 2010 là bao nhiêu phần trăm (coi tốc độ tăng trưởng năm 2010 = 100%) (làm tròn kết quả đến hàng đơn vị).",
+      "correctAnswer": "110"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Năm 2022, nước ta có sản lượng lương thực có hạt là 47,1 triệu tấn và dân số là 99,5 triệu người. Hãy cho biết sản lượng lương thực có hạt bình quân đầu người năm 2022 của nước ta là bao nhiêu kg/người? (làm tròn kết quả đến hàng đơn vị).",
+      "correctAnswer": "473"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Cho bảng số liệu:<br><i>[Hình: bảng diện tích cây trồng (nghìn ha) năm 2015: tổng 14 945,3; hàng năm 11 700,0; lâu năm 3 245,3; năm 2022: tổng 14 370,0; hàng năm 10 652,3; lâu năm 3 717,7]</i><br>Căn cứ vào bảng số liệu trên, cho biết tỉ trọng diện tích cây lâu năm từ năm 2015 đến năm 2022 tăng bao nhiêu phần trăm? (làm tròn kết quả đến một chữ số thập phân).",
+      "correctAnswer": "4,2"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Năm 2023, lực lượng lao động của nước ta là 52,4 triệu người, lao động nữ chiếm 46,8%. Hãy cho biết số lượng lao động nữ trong tổng lao động của nước ta là bao nhiêu triệu người (làm tròn kết quả đến một chữ số thập phân).",
+      "correctAnswer": "24,5"
+    }
+  ]
+}
