@@ -1,0 +1,509 @@
+{
+  "Mon": "Tiếng Anh 12GS — Ôn tập cuối học kì I",
+  "QA": [
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following advertisement/leaflet and choose the option that best fits blank (1).</b><br><b>TASTE THE WORLD IN ONE PLACE!</b><br>Over the last decade, international food festivals have become extremely popular, and people from different cultures have (1) ______ exciting dishes that attract thousands of visitors every year. Yesterday, while I (2) ______ around the Global Food Fair, I noticed a Japanese tea ceremony taking place right next to a booth selling spicy Mexican tacos. The more I explored the fair, the (3) ______ I became about how diverse our city has grown.<br>For many families, this festival is not just (4) ______ ordinary event; it is an opportunity to try new flavours and understand how food connects people from different backgrounds. Organisers have also (5) ______ several cooking workshops to help young people learn about healthy eating habits and global cuisine. As cultural events continue to grow, the (6) ______ people take part in them, the more united the community becomes.<br><b>Question 1:</b>",
+      "A": "introduced",
+      "B": "taken off",
+      "C": "broken down",
+      "D": "looked after",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>TASTE THE WORLD IN ONE PLACE!</b><br>Over the last decade, international food festivals have become extremely popular, and people from different cultures have (1) ______ exciting dishes that attract thousands of visitors every year. Yesterday, while I (2) ______ around the Global Food Fair, I noticed a Japanese tea ceremony taking place right next to a booth selling spicy Mexican tacos. The more I explored the fair, the (3) ______ I became about how diverse our city has grown.<br>For many families, this festival is not just (4) ______ ordinary event; it is an opportunity to try new flavours and understand how food connects people from different backgrounds. Organisers have also (5) ______ several cooking workshops to help young people learn about healthy eating habits and global cuisine. As cultural events continue to grow, the (6) ______ people take part in them, the more united the community becomes.<br><b>Question 2:</b>",
+      "A": "was walking",
+      "B": "walk",
+      "C": "have walked",
+      "D": "walked",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>TASTE THE WORLD IN ONE PLACE!</b><br>Over the last decade, international food festivals have become extremely popular, and people from different cultures have (1) ______ exciting dishes that attract thousands of visitors every year. Yesterday, while I (2) ______ around the Global Food Fair, I noticed a Japanese tea ceremony taking place right next to a booth selling spicy Mexican tacos. The more I explored the fair, the (3) ______ I became about how diverse our city has grown.<br>For many families, this festival is not just (4) ______ ordinary event; it is an opportunity to try new flavours and understand how food connects people from different backgrounds. Organisers have also (5) ______ several cooking workshops to help young people learn about healthy eating habits and global cuisine. As cultural events continue to grow, the (6) ______ people take part in them, the more united the community becomes.<br><b>Question 3:</b>",
+      "A": "interest",
+      "B": "more interested",
+      "C": "interested",
+      "D": "most interested",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>TASTE THE WORLD IN ONE PLACE!</b><br>Over the last decade, international food festivals have become extremely popular, and people from different cultures have (1) ______ exciting dishes that attract thousands of visitors every year. Yesterday, while I (2) ______ around the Global Food Fair, I noticed a Japanese tea ceremony taking place right next to a booth selling spicy Mexican tacos. The more I explored the fair, the (3) ______ I became about how diverse our city has grown.<br>For many families, this festival is not just (4) ______ ordinary event; it is an opportunity to try new flavours and understand how food connects people from different backgrounds. Organisers have also (5) ______ several cooking workshops to help young people learn about healthy eating habits and global cuisine. As cultural events continue to grow, the (6) ______ people take part in them, the more united the community becomes.<br><b>Question 4:</b>",
+      "A": "the",
+      "B": "an",
+      "C": "a",
+      "D": "no article",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>TASTE THE WORLD IN ONE PLACE!</b><br>Over the last decade, international food festivals have become extremely popular, and people from different cultures have (1) ______ exciting dishes that attract thousands of visitors every year. Yesterday, while I (2) ______ around the Global Food Fair, I noticed a Japanese tea ceremony taking place right next to a booth selling spicy Mexican tacos. The more I explored the fair, the (3) ______ I became about how diverse our city has grown.<br>For many families, this festival is not just (4) ______ ordinary event; it is an opportunity to try new flavours and understand how food connects people from different backgrounds. Organisers have also (5) ______ several cooking workshops to help young people learn about healthy eating habits and global cuisine. As cultural events continue to grow, the (6) ______ people take part in them, the more united the community becomes.<br><b>Question 5:</b>",
+      "A": "put off",
+      "B": "carried out",
+      "C": "taken out",
+      "D": "put up",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>TASTE THE WORLD IN ONE PLACE!</b><br>Over the last decade, international food festivals have become extremely popular, and people from different cultures have (1) ______ exciting dishes that attract thousands of visitors every year. Yesterday, while I (2) ______ around the Global Food Fair, I noticed a Japanese tea ceremony taking place right next to a booth selling spicy Mexican tacos. The more I explored the fair, the (3) ______ I became about how diverse our city has grown.<br>For many families, this festival is not just (4) ______ ordinary event; it is an opportunity to try new flavours and understand how food connects people from different backgrounds. Organisers have also (5) ______ several cooking workshops to help young people learn about healthy eating habits and global cuisine. As cultural events continue to grow, the (6) ______ people take part in them, the more united the community becomes.<br><b>Question 6:</b>",
+      "A": "many",
+      "B": "much",
+      "C": "more",
+      "D": "the more",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following advertisement/leaflet and choose the option that best fits blank (7).</b><br><b>Experience the City of the Future!</b><br>Are you interested in how technology is changing everyday life? Don't miss the Urban Technology Expo 2025, held this September in (7) ______ center of Ho Chi Minh City. The event introduces digital solutions that make city living smarter, safer, and more comfortable.<br>Visitors can discover (8) ______ devices that help reduce pollution and improve energy efficiency. Smart air purifiers, automatic recycling bins, and sensor-controlled lighting systems are some of the exciting products on display.<br>Last year, more than 20,000 young people (9) ______ part in the expo. They tested electric bikes, learned about green buildings, and explored new apps for daily life. Many said it was the most eye-opening event they had attended.<br>This year, you'll also meet young scientists presenting (10) ______ projects that aim to improve public safety and support sustainable development. There will be hands-on workshops showing you how to care (11) ______ your neighbourhood using smart community tools. A special highlight is a talk by Linh Pham, a (12) ______ from Viet Nam who created award-winning designs for energy-saving houses.<br>Come and explore the future — intelligent, sustainable, and full of possibilities!<br><b>Question 7:</b>",
+      "A": "a",
+      "B": "an",
+      "C": "the",
+      "D": "no article",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Experience the City of the Future!</b><br>Are you interested in how technology is changing everyday life? Don't miss the Urban Technology Expo 2025, held this September in (7) ______ center of Ho Chi Minh City. The event introduces digital solutions that make city living smarter, safer, and more comfortable.<br>Visitors can discover (8) ______ devices that help reduce pollution and improve energy efficiency. Smart air purifiers, automatic recycling bins, and sensor-controlled lighting systems are some of the exciting products on display.<br>Last year, more than 20,000 young people (9) ______ part in the expo. They tested electric bikes, learned about green buildings, and explored new apps for daily life. Many said it was the most eye-opening event they had attended.<br>This year, you'll also meet young scientists presenting (10) ______ projects that aim to improve public safety and support sustainable development. There will be hands-on workshops showing you how to care (11) ______ your neighbourhood using smart community tools. A special highlight is a talk by Linh Pham, a (12) ______ from Viet Nam who created award-winning designs for energy-saving houses.<br>Come and explore the future — intelligent, sustainable, and full of possibilities!<br><b>Question 8:</b>",
+      "A": "traditional",
+      "B": "creative",
+      "C": "harmful",
+      "D": "automatic",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Experience the City of the Future!</b><br>Are you interested in how technology is changing everyday life? Don't miss the Urban Technology Expo 2025, held this September in (7) ______ center of Ho Chi Minh City. The event introduces digital solutions that make city living smarter, safer, and more comfortable.<br>Visitors can discover (8) ______ devices that help reduce pollution and improve energy efficiency. Smart air purifiers, automatic recycling bins, and sensor-controlled lighting systems are some of the exciting products on display.<br>Last year, more than 20,000 young people (9) ______ part in the expo. They tested electric bikes, learned about green buildings, and explored new apps for daily life. Many said it was the most eye-opening event they had attended.<br>This year, you'll also meet young scientists presenting (10) ______ projects that aim to improve public safety and support sustainable development. There will be hands-on workshops showing you how to care (11) ______ your neighbourhood using smart community tools. A special highlight is a talk by Linh Pham, a (12) ______ from Viet Nam who created award-winning designs for energy-saving houses.<br>Come and explore the future — intelligent, sustainable, and full of possibilities!<br><b>Question 9:</b>",
+      "A": "take",
+      "B": "took",
+      "C": "taking",
+      "D": "taken",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Experience the City of the Future!</b><br>Are you interested in how technology is changing everyday life? Don't miss the Urban Technology Expo 2025, held this September in (7) ______ center of Ho Chi Minh City. The event introduces digital solutions that make city living smarter, safer, and more comfortable.<br>Visitors can discover (8) ______ devices that help reduce pollution and improve energy efficiency. Smart air purifiers, automatic recycling bins, and sensor-controlled lighting systems are some of the exciting products on display.<br>Last year, more than 20,000 young people (9) ______ part in the expo. They tested electric bikes, learned about green buildings, and explored new apps for daily life. Many said it was the most eye-opening event they had attended.<br>This year, you'll also meet young scientists presenting (10) ______ projects that aim to improve public safety and support sustainable development. There will be hands-on workshops showing you how to care (11) ______ your neighbourhood using smart community tools. A special highlight is a talk by Linh Pham, a (12) ______ from Viet Nam who created award-winning designs for energy-saving houses.<br>Come and explore the future — intelligent, sustainable, and full of possibilities!<br><b>Question 10:</b>",
+      "A": "inspiring",
+      "B": "inspired",
+      "C": "inspire",
+      "D": "surprisingly",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Experience the City of the Future!</b><br>Are you interested in how technology is changing everyday life? Don't miss the Urban Technology Expo 2025, held this September in (7) ______ center of Ho Chi Minh City. The event introduces digital solutions that make city living smarter, safer, and more comfortable.<br>Visitors can discover (8) ______ devices that help reduce pollution and improve energy efficiency. Smart air purifiers, automatic recycling bins, and sensor-controlled lighting systems are some of the exciting products on display.<br>Last year, more than 20,000 young people (9) ______ part in the expo. They tested electric bikes, learned about green buildings, and explored new apps for daily life. Many said it was the most eye-opening event they had attended.<br>This year, you'll also meet young scientists presenting (10) ______ projects that aim to improve public safety and support sustainable development. There will be hands-on workshops showing you how to care (11) ______ your neighbourhood using smart community tools. A special highlight is a talk by Linh Pham, a (12) ______ from Viet Nam who created award-winning designs for energy-saving houses.<br>Come and explore the future — intelligent, sustainable, and full of possibilities!<br><b>Question 11:</b>",
+      "A": "in",
+      "B": "at",
+      "C": "for",
+      "D": "about",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Experience the City of the Future!</b><br>Are you interested in how technology is changing everyday life? Don't miss the Urban Technology Expo 2025, held this September in (7) ______ center of Ho Chi Minh City. The event introduces digital solutions that make city living smarter, safer, and more comfortable.<br>Visitors can discover (8) ______ devices that help reduce pollution and improve energy efficiency. Smart air purifiers, automatic recycling bins, and sensor-controlled lighting systems are some of the exciting products on display.<br>Last year, more than 20,000 young people (9) ______ part in the expo. They tested electric bikes, learned about green buildings, and explored new apps for daily life. Many said it was the most eye-opening event they had attended.<br>This year, you'll also meet young scientists presenting (10) ______ projects that aim to improve public safety and support sustainable development. There will be hands-on workshops showing you how to care (11) ______ your neighbourhood using smart community tools. A special highlight is a talk by Linh Pham, a (12) ______ from Viet Nam who created award-winning designs for energy-saving houses.<br>Come and explore the future — intelligent, sustainable, and full of possibilities!<br><b>Question 12:</b>",
+      "A": "well-known engineer",
+      "B": "modern writer",
+      "C": "talented singer",
+      "D": "famous athlete",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following announcement and choose the correct option that best fits blank (1).</b><br><b>ANNOUNCEMENT FOR VOLUNTEER RECRUITMENT!</b><br>Have you ever considered engaging in (1) ______ work and wished to gain hands-on experience in teaching citizens how to utilize digital public services? If so, we invite you to join us as (2) ______ UNDP volunteer.<br>Selection criteria:<br>- Must be over 18 years old;<br>- Have experience as a proficient PC user;<br>- Be an advanced user of mobile applications;<br>- Possess excellent communication skills;<br>- Own a computer with a functional video camera and audio system.<br>Selected candidates, who (3) ______ their qualifications, will undergo online training to teach citizens about digital public services. (4) ______, they must also be prepared to work remotely and across different regions.<br>(5) ______ have been accepted from all regions of Kazakhstan since April 15, 2025, and will continue until May 2, 2025.<br>Don't miss this opportunity to make a difference!<br><b>Question 1:</b>",
+      "A": "volunteer",
+      "B": "voluntary",
+      "C": "volunteering",
+      "D": "voluntarily",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>ANNOUNCEMENT FOR VOLUNTEER RECRUITMENT!</b><br>Have you ever considered engaging in (1) ______ work and wished to gain hands-on experience in teaching citizens how to utilize digital public services? If so, we invite you to join us as (2) ______ UNDP volunteer.<br>Selection criteria:<br>- Must be over 18 years old;<br>- Have experience as a proficient PC user;<br>- Be an advanced user of mobile applications;<br>- Possess excellent communication skills;<br>- Own a computer with a functional video camera and audio system.<br>Selected candidates, who (3) ______ their qualifications, will undergo online training to teach citizens about digital public services. (4) ______, they must also be prepared to work remotely and across different regions.<br>(5) ______ have been accepted from all regions of Kazakhstan since April 15, 2025, and will continue until May 2, 2025.<br>Don't miss this opportunity to make a difference!<br><b>Question 2:</b>",
+      "A": "a",
+      "B": "an",
+      "C": "the",
+      "D": "no article",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>ANNOUNCEMENT FOR VOLUNTEER RECRUITMENT!</b><br>Have you ever considered engaging in (1) ______ work and wished to gain hands-on experience in teaching citizens how to utilize digital public services? If so, we invite you to join us as (2) ______ UNDP volunteer.<br>Selection criteria:<br>- Must be over 18 years old;<br>- Have experience as a proficient PC user;<br>- Be an advanced user of mobile applications;<br>- Possess excellent communication skills;<br>- Own a computer with a functional video camera and audio system.<br>Selected candidates, who (3) ______ their qualifications, will undergo online training to teach citizens about digital public services. (4) ______, they must also be prepared to work remotely and across different regions.<br>(5) ______ have been accepted from all regions of Kazakhstan since April 15, 2025, and will continue until May 2, 2025.<br>Don't miss this opportunity to make a difference!<br><b>Question 3:</b>",
+      "A": "demonstrated",
+      "B": "have demonstrated",
+      "C": "were demonstrated",
+      "D": "have been demonstrated",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>ANNOUNCEMENT FOR VOLUNTEER RECRUITMENT!</b><br>Have you ever considered engaging in (1) ______ work and wished to gain hands-on experience in teaching citizens how to utilize digital public services? If so, we invite you to join us as (2) ______ UNDP volunteer.<br>Selection criteria:<br>- Must be over 18 years old;<br>- Have experience as a proficient PC user;<br>- Be an advanced user of mobile applications;<br>- Possess excellent communication skills;<br>- Own a computer with a functional video camera and audio system.<br>Selected candidates, who (3) ______ their qualifications, will undergo online training to teach citizens about digital public services. (4) ______, they must also be prepared to work remotely and across different regions.<br>(5) ______ have been accepted from all regions of Kazakhstan since April 15, 2025, and will continue until May 2, 2025.<br>Don't miss this opportunity to make a difference!<br><b>Question 4:</b>",
+      "A": "Therefore",
+      "B": "Because",
+      "C": "Although",
+      "D": "Moreover",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>ANNOUNCEMENT FOR VOLUNTEER RECRUITMENT!</b><br>Have you ever considered engaging in (1) ______ work and wished to gain hands-on experience in teaching citizens how to utilize digital public services? If so, we invite you to join us as (2) ______ UNDP volunteer.<br>Selection criteria:<br>- Must be over 18 years old;<br>- Have experience as a proficient PC user;<br>- Be an advanced user of mobile applications;<br>- Possess excellent communication skills;<br>- Own a computer with a functional video camera and audio system.<br>Selected candidates, who (3) ______ their qualifications, will undergo online training to teach citizens about digital public services. (4) ______, they must also be prepared to work remotely and across different regions.<br>(5) ______ have been accepted from all regions of Kazakhstan since April 15, 2025, and will continue until May 2, 2025.<br>Don't miss this opportunity to make a difference!<br><b>Question 5:</b>",
+      "A": "Applications",
+      "B": "Qualifications",
+      "C": "Letters",
+      "D": "Experiences",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following leaflet and choose the correct option that best fits blank (6).</b><br><b>EXPERIENCE THE TRANSFORMATION OF URBAN LIFE AT OUR EXHIBITION!</b><br>- Compare past and present urban (6) ______: The more you explore the historical and modern aspects of urbanization, (7) ______ your understanding of its impact becomes.<br>- Discover cultural shifts and technological advancements: Urbanization has led to significant changes in society, (8) ______ have transformed how we live and interact.<br>- Engage with interactive exhibits showcasing modern urban innovations: The more you interact (9) ______ these displays, the more insights you'll gain into the future of city living.<br>Date: March 15th - March 30th, 2024<br>Location: City Museum, 123 Main Street, Anytown.<br><b>Question 6:</b>",
+      "A": "environments",
+      "B": "environmental",
+      "C": "environmentalists",
+      "D": "environmentally",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>EXPERIENCE THE TRANSFORMATION OF URBAN LIFE AT OUR EXHIBITION!</b><br>- Compare past and present urban (6) ______: The more you explore the historical and modern aspects of urbanization, (7) ______ your understanding of its impact becomes.<br>- Discover cultural shifts and technological advancements: Urbanization has led to significant changes in society, (8) ______ have transformed how we live and interact.<br>- Engage with interactive exhibits showcasing modern urban innovations: The more you interact (9) ______ these displays, the more insights you'll gain into the future of city living.<br>Date: March 15th - March 30th, 2024<br>Location: City Museum, 123 Main Street, Anytown.<br><b>Question 7:</b>",
+      "A": "deeper",
+      "B": "the deeper",
+      "C": "the deepest",
+      "D": "deepest",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>EXPERIENCE THE TRANSFORMATION OF URBAN LIFE AT OUR EXHIBITION!</b><br>- Compare past and present urban (6) ______: The more you explore the historical and modern aspects of urbanization, (7) ______ your understanding of its impact becomes.<br>- Discover cultural shifts and technological advancements: Urbanization has led to significant changes in society, (8) ______ have transformed how we live and interact.<br>- Engage with interactive exhibits showcasing modern urban innovations: The more you interact (9) ______ these displays, the more insights you'll gain into the future of city living.<br>Date: March 15th - March 30th, 2024<br>Location: City Museum, 123 Main Street, Anytown.<br><b>Question 8:</b>",
+      "A": "who",
+      "B": "whom",
+      "C": "which",
+      "D": "that",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>EXPERIENCE THE TRANSFORMATION OF URBAN LIFE AT OUR EXHIBITION!</b><br>- Compare past and present urban (6) ______: The more you explore the historical and modern aspects of urbanization, (7) ______ your understanding of its impact becomes.<br>- Discover cultural shifts and technological advancements: Urbanization has led to significant changes in society, (8) ______ have transformed how we live and interact.<br>- Engage with interactive exhibits showcasing modern urban innovations: The more you interact (9) ______ these displays, the more insights you'll gain into the future of city living.<br>Date: March 15th - March 30th, 2024<br>Location: City Museum, 123 Main Street, Anytown.<br><b>Question 9:</b>",
+      "A": "at",
+      "B": "on",
+      "C": "for",
+      "D": "with",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage and choose the correct word or phrase that best fits blank (10).</b><br>Globalisation has turned the world economy into (10) ______ giant, interconnected web. This has made job markets fiercely competitive and talent and opportunities in the labour market more diverse and digitally accessible.<br>Jobs can be widely publicised and explored online and are no longer tied to your city of birth. We now live in a world (11) ______ the skills you learned yesterday might not be enough for today's job market.<br>The job market is transforming, with new careers emerging as automation and artificial intelligence (AI) (12) ______. Risks and price policies can be efficiently assessed using AI, (13) ______ insurance underwriters redundant while advanced software in banking and finance mean data analysis can be automated.<br>Online booking has reduced demand for travel agents and desktop publishers are replaced by user-friendly software, which allows (14) ______ people to create their own materials. These changes highlight the need for professionals to update their skills and adapt to a technologically evolving job market.<br><b>Question 11 (blank 10):</b>",
+      "A": "the",
+      "B": "an",
+      "C": "a",
+      "D": "Ø (no article)",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage and choose the correct word or phrase that best fits blank (11).</b><br>Globalisation has turned the world economy into (10) ______ giant, interconnected web. This has made job markets fiercely competitive and talent and opportunities in the labour market more diverse and digitally accessible.<br>Jobs can be widely publicised and explored online and are no longer tied to your city of birth. We now live in a world (11) ______ the skills you learned yesterday might not be enough for today's job market.<br>The job market is transforming, with new careers emerging as automation and artificial intelligence (AI) (12) ______. Risks and price policies can be efficiently assessed using AI, (13) ______ insurance underwriters redundant while advanced software in banking and finance mean data analysis can be automated.<br>Online booking has reduced demand for travel agents and desktop publishers are replaced by user-friendly software, which allows (14) ______ people to create their own materials. These changes highlight the need for professionals to update their skills and adapt to a technologically evolving job market.<br><b>Question 12 (blank 11):</b>",
+      "A": "who",
+      "B": "which",
+      "C": "whom",
+      "D": "where",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage and choose the correct word or phrase that best fits blank (12).</b><br>Globalisation has turned the world economy into (10) ______ giant, interconnected web. This has made job markets fiercely competitive and talent and opportunities in the labour market more diverse and digitally accessible.<br>Jobs can be widely publicised and explored online and are no longer tied to your city of birth. We now live in a world (11) ______ the skills you learned yesterday might not be enough for today's job market.<br>The job market is transforming, with new careers emerging as automation and artificial intelligence (AI) (12) ______. Risks and price policies can be efficiently assessed using AI, (13) ______ insurance underwriters redundant while advanced software in banking and finance mean data analysis can be automated.<br>Online booking has reduced demand for travel agents and desktop publishers are replaced by user-friendly software, which allows (14) ______ people to create their own materials. These changes highlight the need for professionals to update their skills and adapt to a technologically evolving job market.<br><b>Question 13 (blank 12):</b>",
+      "A": "advances",
+      "B": "demands",
+      "C": "careers",
+      "D": "experience",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage and choose the correct word or phrase that best fits blank (13).</b><br>Globalisation has turned the world economy into (10) ______ giant, interconnected web. This has made job markets fiercely competitive and talent and opportunities in the labour market more diverse and digitally accessible.<br>Jobs can be widely publicised and explored online and are no longer tied to your city of birth. We now live in a world (11) ______ the skills you learned yesterday might not be enough for today's job market.<br>The job market is transforming, with new careers emerging as automation and artificial intelligence (AI) (12) ______. Risks and price policies can be efficiently assessed using AI, (13) ______ insurance underwriters redundant while advanced software in banking and finance mean data analysis can be automated.<br>Online booking has reduced demand for travel agents and desktop publishers are replaced by user-friendly software, which allows (14) ______ people to create their own materials. These changes highlight the need for professionals to update their skills and adapt to a technologically evolving job market.<br><b>Question 14 (blank 13):</b>",
+      "A": "having",
+      "B": "making",
+      "C": "doing",
+      "D": "going",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage and choose the correct word or phrase that best fits blank (14).</b><br>Globalisation has turned the world economy into (10) ______ giant, interconnected web. This has made job markets fiercely competitive and talent and opportunities in the labour market more diverse and digitally accessible.<br>Jobs can be widely publicised and explored online and are no longer tied to your city of birth. We now live in a world (11) ______ the skills you learned yesterday might not be enough for today's job market.<br>The job market is transforming, with new careers emerging as automation and artificial intelligence (AI) (12) ______. Risks and price policies can be efficiently assessed using AI, (13) ______ insurance underwriters redundant while advanced software in banking and finance mean data analysis can be automated.<br>Online booking has reduced demand for travel agents and desktop publishers are replaced by user-friendly software, which allows (14) ______ people to create their own materials. These changes highlight the need for professionals to update their skills and adapt to a technologically evolving job market.<br><b>Question 15 (blank 14):</b>",
+      "A": "much",
+      "B": "a lot of",
+      "C": "few",
+      "D": "little",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 3: Read the following passage and choose the correct option that best fits blank (1).</b><br>Urbanization is often discussed in reference to countries that are currently in the process of industrializing and urbanizing. (1) ______, it is important to note that all industrialized nations have experienced urbanization at some point in their history. Moreover, urbanization is on the (2) ______ all over the globe.<br>One effect of this huge increase in people living in urban areas is the rise of the megacity, (3) ______ is a city that has more than 10 million inhabitants. There are now cities with even more than that. Tokyo, Japan, for example, has nearly 40 million residents. (4) ______ effect of urbanization is urban sprawl. Urban expansion is when the population of a city becomes dispersed over an increasingly large geographical area. This movement from higher density urban cores to lower density suburbs (5) ______ that as cities expand, they often begin to take up significant tracts of land formerly used for agriculture.<br><b>Question 1:</b>",
+      "A": "Therefore",
+      "B": "However",
+      "C": "In addition",
+      "D": "Instead",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 3: Urbanization</b><br>Urbanization is often discussed in reference to countries that are currently in the process of industrializing and urbanizing. (1) ______, it is important to note that all industrialized nations have experienced urbanization at some point in their history. Moreover, urbanization is on the (2) ______ all over the globe.<br>One effect of this huge increase in people living in urban areas is the rise of the megacity, (3) ______ is a city that has more than 10 million inhabitants. There are now cities with even more than that. Tokyo, Japan, for example, has nearly 40 million residents. (4) ______ effect of urbanization is urban sprawl. Urban expansion is when the population of a city becomes dispersed over an increasingly large geographical area. This movement from higher density urban cores to lower density suburbs (5) ______ that as cities expand, they often begin to take up significant tracts of land formerly used for agriculture.<br><b>Question 2:</b>",
+      "A": "rise",
+      "B": "advance",
+      "C": "boost",
+      "D": "fall",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 3: Urbanization</b><br>Urbanization is often discussed in reference to countries that are currently in the process of industrializing and urbanizing. (1) ______, it is important to note that all industrialized nations have experienced urbanization at some point in their history. Moreover, urbanization is on the (2) ______ all over the globe.<br>One effect of this huge increase in people living in urban areas is the rise of the megacity, (3) ______ is a city that has more than 10 million inhabitants. There are now cities with even more than that. Tokyo, Japan, for example, has nearly 40 million residents. (4) ______ effect of urbanization is urban sprawl. Urban expansion is when the population of a city becomes dispersed over an increasingly large geographical area. This movement from higher density urban cores to lower density suburbs (5) ______ that as cities expand, they often begin to take up significant tracts of land formerly used for agriculture.<br><b>Question 3:</b>",
+      "A": "when",
+      "B": "that",
+      "C": "where",
+      "D": "which",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 3: Urbanization</b><br>Urbanization is often discussed in reference to countries that are currently in the process of industrializing and urbanizing. (1) ______, it is important to note that all industrialized nations have experienced urbanization at some point in their history. Moreover, urbanization is on the (2) ______ all over the globe.<br>One effect of this huge increase in people living in urban areas is the rise of the megacity, (3) ______ is a city that has more than 10 million inhabitants. There are now cities with even more than that. Tokyo, Japan, for example, has nearly 40 million residents. (4) ______ effect of urbanization is urban sprawl. Urban expansion is when the population of a city becomes dispersed over an increasingly large geographical area. This movement from higher density urban cores to lower density suburbs (5) ______ that as cities expand, they often begin to take up significant tracts of land formerly used for agriculture.<br><b>Question 4:</b>",
+      "A": "Other",
+      "B": "The other",
+      "C": "Another",
+      "D": "Others",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 3: Urbanization</b><br>Urbanization is often discussed in reference to countries that are currently in the process of industrializing and urbanizing. (1) ______, it is important to note that all industrialized nations have experienced urbanization at some point in their history. Moreover, urbanization is on the (2) ______ all over the globe.<br>One effect of this huge increase in people living in urban areas is the rise of the megacity, (3) ______ is a city that has more than 10 million inhabitants. There are now cities with even more than that. Tokyo, Japan, for example, has nearly 40 million residents. (4) ______ effect of urbanization is urban sprawl. Urban expansion is when the population of a city becomes dispersed over an increasingly large geographical area. This movement from higher density urban cores to lower density suburbs (5) ______ that as cities expand, they often begin to take up significant tracts of land formerly used for agriculture.<br><b>Question 5:</b>",
+      "A": "means",
+      "B": "says",
+      "C": "considers",
+      "D": "thinks",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 4: Read the following passage and choose the correct option that best fits blank (1).</b><br><b>RUSH HOUR</b><br>Rush hour is the time when many people go to and come back from work, particularly in big cities where this phenomenon occurs every morning and evening. During these peak hours, the roads and buses are incredibly busy due to the high volume of vehicles. (1) ______ people choose to live in cities due to the abundance of job opportunities and educational institutions, a trend known as urbanisation. This results (2) ______ an increasing number of people moving to urban areas, leading to overcrowding in certain places. During rush hours, the congestion caused by the numerous cars and buses can make the journey to work or school lengthy and stressful for many. (3) ______, the poor air quality resulting from vehicle emissions can negatively impact people's health. To (4) ______ these issues, city planners strive to improve living conditions by constructing more roads and enhancing public transportation systems. They also create bike lanes and pedestrian-friendly sidewalks, (5) ______ allow people to safely walk or cycle. These efforts contribute to making cities more livable and enjoyable.<br><b>Question 1:</b>",
+      "A": "Much",
+      "B": "Every",
+      "C": "Many",
+      "D": "A lots of",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 4: RUSH HOUR</b><br>Rush hour is the time when many people go to and come back from work, particularly in big cities where this phenomenon occurs every morning and evening. During these peak hours, the roads and buses are incredibly busy due to the high volume of vehicles. (1) ______ people choose to live in cities due to the abundance of job opportunities and educational institutions, a trend known as urbanisation. This results (2) ______ an increasing number of people moving to urban areas, leading to overcrowding in certain places. During rush hours, the congestion caused by the numerous cars and buses can make the journey to work or school lengthy and stressful for many. (3) ______, the poor air quality resulting from vehicle emissions can negatively impact people's health. To (4) ______ these issues, city planners strive to improve living conditions by constructing more roads and enhancing public transportation systems. They also create bike lanes and pedestrian-friendly sidewalks, (5) ______ allow people to safely walk or cycle. These efforts contribute to making cities more livable and enjoyable.<br><b>Question 2:</b>",
+      "A": "for",
+      "B": "on",
+      "C": "with",
+      "D": "in",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 4: RUSH HOUR</b><br>Rush hour is the time when many people go to and come back from work, particularly in big cities where this phenomenon occurs every morning and evening. During these peak hours, the roads and buses are incredibly busy due to the high volume of vehicles. (1) ______ people choose to live in cities due to the abundance of job opportunities and educational institutions, a trend known as urbanisation. This results (2) ______ an increasing number of people moving to urban areas, leading to overcrowding in certain places. During rush hours, the congestion caused by the numerous cars and buses can make the journey to work or school lengthy and stressful for many. (3) ______, the poor air quality resulting from vehicle emissions can negatively impact people's health. To (4) ______ these issues, city planners strive to improve living conditions by constructing more roads and enhancing public transportation systems. They also create bike lanes and pedestrian-friendly sidewalks, (5) ______ allow people to safely walk or cycle. These efforts contribute to making cities more livable and enjoyable.<br><b>Question 3:</b>",
+      "A": "Furthermore",
+      "B": "However",
+      "C": "Therefore",
+      "D": "In addition to",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 4: RUSH HOUR</b><br>Rush hour is the time when many people go to and come back from work, particularly in big cities where this phenomenon occurs every morning and evening. During these peak hours, the roads and buses are incredibly busy due to the high volume of vehicles. (1) ______ people choose to live in cities due to the abundance of job opportunities and educational institutions, a trend known as urbanisation. This results (2) ______ an increasing number of people moving to urban areas, leading to overcrowding in certain places. During rush hours, the congestion caused by the numerous cars and buses can make the journey to work or school lengthy and stressful for many. (3) ______, the poor air quality resulting from vehicle emissions can negatively impact people's health. To (4) ______ these issues, city planners strive to improve living conditions by constructing more roads and enhancing public transportation systems. They also create bike lanes and pedestrian-friendly sidewalks, (5) ______ allow people to safely walk or cycle. These efforts contribute to making cities more livable and enjoyable.<br><b>Question 4:</b>",
+      "A": "deal",
+      "B": "address",
+      "C": "overcome",
+      "D": "destroy",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Đề 4: RUSH HOUR</b><br>Rush hour is the time when many people go to and come back from work, particularly in big cities where this phenomenon occurs every morning and evening. During these peak hours, the roads and buses are incredibly busy due to the high volume of vehicles. (1) ______ people choose to live in cities due to the abundance of job opportunities and educational institutions, a trend known as urbanisation. This results (2) ______ an increasing number of people moving to urban areas, leading to overcrowding in certain places. During rush hours, the congestion caused by the numerous cars and buses can make the journey to work or school lengthy and stressful for many. (3) ______, the poor air quality resulting from vehicle emissions can negatively impact people's health. To (4) ______ these issues, city planners strive to improve living conditions by constructing more roads and enhancing public transportation systems. They also create bike lanes and pedestrian-friendly sidewalks, (5) ______ allow people to safely walk or cycle. These efforts contribute to making cities more livable and enjoyable.<br><b>Question 5:</b>",
+      "A": "which",
+      "B": "that",
+      "C": "who",
+      "D": "where",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage about The World of Work and choose the best answer.</b><br>[I] In today's rapidly evolving world, the landscape of work is transforming in unprecedented ways. [II] The rise of technology, globalization, and changing societal values have all contributed to a new understanding of what it means to work. [III], and the way we approach employment is continuously shifting. [IV] As a result, individuals must adapt to these changes, enhancing their skills and embracing new opportunities.<br>One of the most significant changes in the world of work is the impact of technology. Automation and artificial intelligence are not only <b>reshaping</b> industries but also changing the skill sets required for various roles. For example, jobs that once required manual labor are increasingly being performed by machines, which necessitates a workforce that is skilled in technology. According to recent studies, nearly 50% of current jobs could be automated within the next decade. This statistic highlights the urgent need for workers to adapt and learn new skills to remain competitive in the job market.<br>Another important factor is the rise of remote work. The COVID-19 pandemic accelerated this trend, leading many companies to adopt flexible working arrangements. Remote work allows employees to have a better <b>work-life balance</b>, but it also comes with challenges. For instance, workers may experience feelings of isolation or difficulty in separating <b>their</b> work from personal life. To mitigate these issues, companies are encouraged to implement effective communication tools and promote a supportive work culture.<br>As the world of work continues to evolve, so do the expectations of employees. Workers today prioritize job satisfaction, meaningful work, and opportunities for growth over traditional benefits like job security and retirement plans. Organizations that can offer a positive work environment and support professional development are more likely to attract and retain top talent.<br>The world of work is in a state of flux, driven by technological advancements, changing employee expectations, and the rise of remote work. <b>To thrive in this new environment, individuals and organizations must embrace adaptability, invest in continuous learning, and foster a supportive work culture.</b> As we navigate these changes, we have the opportunity to create a more fulfilling and sustainable work life for everyone.<br><b>Question 1:</b> Where in paragraph 1 does the following sentence best fit?<br>\"Traditional job roles are being redefined\"",
+      "A": "[I]",
+      "B": "[II]",
+      "C": "[III]",
+      "D": "[IV]",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: The World of Work</b><br>Automation and artificial intelligence are not only <b>reshaping</b> industries but also changing the skill sets required for various roles.<br><b>Question 2:</b> The word \"reshaping\" in paragraph 2 is OPPOSITE in meaning to _________.",
+      "A": "Reforming",
+      "B": "Destroying",
+      "C": "Adjusting",
+      "D": "Modifying",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: The World of Work</b><br>Another important factor is the rise of remote work. The COVID-19 pandemic accelerated this trend, leading many companies to adopt flexible working arrangements. Remote work allows employees to have a better <b>work-life balance</b>, but it also comes with challenges. For instance, workers may experience feelings of isolation or difficulty in separating <b>their</b> work from personal life. To mitigate these issues, companies are encouraged to implement effective communication tools and promote a supportive work culture.<br><b>Question 3:</b> According to paragraph 3, which of the following is NOT mentioned as a benefit of remote work?",
+      "A": "Increased collaboration among team members",
+      "B": "Better work-life balance",
+      "C": "Flexibility in working arrangements",
+      "D": "Improved job satisfaction",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: The World of Work</b><br>Remote work allows employees to have a better <b>work-life balance</b>, but it also comes with challenges.<br><b>Question 4:</b> The phrase \"work-life balance\" in paragraph 3 could be best replaced by _________.",
+      "A": "Carry on",
+      "B": "Balance out",
+      "C": "Take up",
+      "D": "Give in",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: The World of Work</b><br>For instance, workers may experience feelings of isolation or difficulty in separating <b>their</b> work from personal life.<br><b>Question 5:</b> The word \"their\" in paragraph 3 refers to _________.",
+      "A": "Companies",
+      "B": "Tools",
+      "C": "Workers",
+      "D": "Workers",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: The World of Work</b><br>Automation and artificial intelligence are not only reshaping industries but also changing the skill sets required for various roles... According to recent studies, nearly 50% of current jobs could be automated within the next decade. This statistic highlights the urgent need for workers to adapt and learn new skills to remain competitive in the job market.<br><b>Question 6:</b> Which of the following can be inferred from the passage?",
+      "A": "The traditional office environment will become obsolete as remote work becomes the norm.",
+      "B": "Employees who do not adapt to new technologies may struggle to find employment in the future.",
+      "C": "Organizations that focus on employee satisfaction will have lower turnover rates.",
+      "D": "The shift towards automation will lead to a decrease in the overall number of jobs available.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: The World of Work</b><br><b>Question 7:</b> Which of the following best summarises the passage?",
+      "A": "The rise of technology and remote work is transforming the job market, requiring workers to adapt and prioritize job satisfaction and professional development.",
+      "B": "Traditional job roles are disappearing as automation takes over, making it difficult for employees to maintain a work-life balance.",
+      "C": "Organizations must focus on job security and retirement plans to retain talent in an evolving work environment.",
+      "D": "The COVID-19 pandemic has shown that remote work is the only solution for modern employment challenges.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Read the following passage and choose the correct answer.</b><br>Job interviews can be challenging, but with the right preparation, you can significantly increase your chances of success. One of the most crucial steps is to research the company thoroughly. Understanding their mission, values, and recent achievements will help you <b>tailor</b> your answers to align with their goals. This effort shows the interviewers that you are genuinely interested in the position and that you've taken the time to learn about them.<br>Practicing common interview questions is another essential tip. Questions like 'Tell me about yourself' or 'What are your strengths and weaknesses?' are often asked, and having well-prepared responses will make you feel more confident. It's also wise to prepare a few questions to ask <b>them</b> about the role or the company. This not only shows your engagement but also helps you determine if the job is the right fit for you.<br>Dressing appropriately and arriving early are simple yet effective ways to make a good impression. First impressions matter, so wearing professional attire and being punctual demonstrate respect for the interview process. Arriving a few minutes early also gives you time to relax and compose yourself before the interview begins. During the interview, maintain a positive and confident attitude, even if you feel nervous. They are evaluating not just your skills but also how you handle pressure and interact with others.<br>By following these tips, you can approach your interview with confidence and increase your chances of securing the job. Preparation and a positive mindset are key to making a strong impression.<br><b>Question 1:</b> What is the main idea of the passage?",
+      "A": "The importance of dressing appropriately",
+      "B": "The benefits of researching the company before an interview",
+      "C": "Tips for increasing your chances of success in a job interview",
+      "D": "The challenges of answering common interview questions",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: Job interviews</b><br>Understanding their mission, values, and recent achievements will help you <b>tailor</b> your answers to align with their goals.<br><b>Question 2:</b> The word \"tailor\" in paragraph 1 is CLOSEST in meaning to _______.",
+      "A": "create",
+      "B": "adjust",
+      "C": "disregard",
+      "D": "follow",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: Job interviews</b><br>This effort shows the interviewers that you are genuinely interested... It's also wise to prepare a few questions to ask <b>them</b> about the role or the company.<br><b>Question 3:</b> The word \"them\" in paragraph 2 refers to _______.",
+      "A": "interviewers",
+      "B": "interviewees",
+      "C": "responses",
+      "D": "questions",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: Job interviews</b><br>Practicing common interview questions is another essential tip. Questions like 'Tell me about yourself' or 'What are your strengths and weaknesses?' are often asked, and having well-prepared responses will make you feel more confident.<br><b>Question 4:</b> According to the passage, why is it important to practice common interview questions?",
+      "A": "To make a good first impression",
+      "B": "To feel more confident during the interview",
+      "C": "To avoid any difficult questions",
+      "D": "To show off your skills",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: Job interviews</b><br>Dressing appropriately and arriving early are simple yet effective ways to make a good impression. First impressions matter, so wearing professional attire and being punctual demonstrate respect for the interview process. Arriving a few minutes early also gives you time to relax and compose yourself before the interview begins. During the interview, maintain a positive and confident attitude, even if you feel nervous. They are evaluating not just your skills but also how you handle pressure and interact with others.<br><b>Question 5:</b> Which of the following can best paraphrase paragraph 3?",
+      "A": "Arriving late is acceptable if you dress professionally and stay calm during the interview.",
+      "B": "Interviewers only care about your qualifications, not how you present yourself.",
+      "C": "Dressing properly and being on time are the best ways of making a good impression during the interview",
+      "D": "Making a good impression involves dressing properly, being on time, and showing confidence during the interview.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>Passage: Job interviews</b><br><b>Question 6:</b> It can be inferred from the passage that _______.",
+      "A": "Interviews are always stressful and impossible to prepare for.",
+      "B": "Researching the company guarantees you will get the job.",
+      "C": "Asking questions during an interview is unnecessary.",
+      "D": "Preparing for an interview can help reduce nervousness.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences to make a meaningful dialogue/paragraph/letter.</b><br><b>Question 1:</b><br>a. Tom: Good morning, Alice! Did you sleep well?<br>b. Alice: Yes, thank you. How about you?<br>c. Alice: Good morning, Tom!",
+      "A": "a – b – c",
+      "B": "c – b – a",
+      "C": "b – c – a",
+      "D": "c – a – b",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences.</b><br><b>Question 2:</b><br>a. Jack: Morning, Emily! It was good, thanks. I went hiking with some friends. How about you?<br>b. Emily: Good morning, Jack! How was your weekend?<br>c. Emily: Sounds fun! I had a relaxing weekend at home. Hey, have you seen the agenda?<br>d. Emily: Alright, thanks. Oh, and don't forget, we have that client presentation at 2 PM.<br>e. Jack: Not yet. Let me check my email.",
+      "A": "a – b – c – d – e",
+      "B": "c – b – a – e – d",
+      "C": "b – a – c – e – d",
+      "D": "c – a – b – d – e",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences.</b><br><b>Question 3:</b><br>a. Apart from songs, Van Cao also wrote poems and had some paintings.<br>b. He died on July 10th, 1995.<br>c. Van Cao is known as a very talented musician and highly appreciated by The Vietnamese people.<br>d. He started to compose music when he was very young.<br>e. Van Cao was born on November 15th 1923 in Nam Dinh, from a family of poor workers.<br>f. He wrote the first song in 1939 and quickly became famous.<br>g. His piece of music 'Tien Quan Ca' was chosen as the National anthem in 1944.",
+      "A": "e-d-c-f-a-g-b",
+      "B": "e-d-f-g-a-b-c",
+      "C": "f-g-a-e-d-b-c",
+      "D": "c-g-e-d-a-b-f",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences.</b><br><b>Question 4:</b><br>a. Regular physical activity is essential for maintaining good health.<br>b. Additionally, it improves mental well-being by reducing stress and anxiety.<br>c. First, it not only helps in weight management but boosts our immune system as well.<br>d. Dear Jane, I was thinking about our conversation on staying fit and wanted to share some thoughts on exercise.<br>e. Take care.<br>f. Exercise can also be a fun social activity, whether it's a team sport or a group fitness class.",
+      "A": "d-c-f-a-b-e",
+      "B": "d-c-a-b-f-e",
+      "C": "d-f-a-c-b-e",
+      "D": "d-a-c-b-f-e",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences.</b><br><b>Question 5:</b><br>a. It was the first device that combined a phone, a camera, and an Internet browser in one compact gadget.<br>b. Many people agree that the invention of the smartphone has completely changed modern life.<br>c. Because of smartphones, we can now work, study, and entertain ourselves anywhere and anytime.<br>d. Today, it continues to develop with new features like AI assistants and high-quality cameras.<br>e. When it was first introduced, it immediately attracted users around the world.",
+      "A": "b – a – e – c – d",
+      "B": "a – b – e – c – d",
+      "C": "b – e – a – c – d",
+      "D": "b – a – c – e – d",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences.</b><br><b>Question 6:</b><br>Dear Mrs. Smith,<br>a. Additionally, I am thrilled to share some new opportunities that have emerged as a result.<br>b. I hope this letter finds you in good health and spirits.<br>c. Finally, I look forward to discussing these developments further in our upcoming meeting.<br>d. Firstly, I would like to extend my sincerest gratitude for your ongoing support and collaboration.<br>e. Besides, I am excited to inform you about the progress we've made on our latest project.<br>Yours sincerely,<br>Jane",
+      "A": "b-c-a-e-d",
+      "B": "b-d-e-a-c",
+      "C": "b-a-d-e-c",
+      "D": "b-e-d-a-c",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "<b>WRITING - Part 1: Choose the correct arrangement of the sentences.</b><br><b>Question 7:</b><br>Dear Hiring Manager,<br>a. In addition to my Bachelor's degree in Computer Science, I have completed professional certificates in cybersecurity and cloud computing.<br>b. I am writing to apply for the IT Systems Analyst position listed on your LinkedIn page.<br>c. Thank you for your time and consideration.<br>d. My recent role at TechNova involved analyzing infrastructure risks and proposing efficient system upgrades.<br>e. These experiences have refined my problem-solving skills and strengthened my ability to work under pressure.<br>Yours faithfully,<br>John",
+      "A": "b-a-d-e-c",
+      "B": "b-d-a-e-c",
+      "C": "b-a-d-c-e",
+      "D": "b-d-e-a-c",
+      "True": "A"
+    }
+  ]
+}

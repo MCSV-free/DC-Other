@@ -1,0 +1,464 @@
+{
+  "Mon": "Giáo dục quốc phòng và an ninh 12 — Ôn tập kiểm tra cuối HKI",
+  "QA": [
+    {
+      "type": "multiple_choice",
+      "Q": "Âm mưu của chiến lược \"diễn biến hòa bình\" hướng tới mục tiêu",
+      "A": "Xóa bỏ vai trò quản lý của Nhà nước và phát triển nền kinh tế thị trường tự do",
+      "B": "Xóa bỏ vai trò lãnh đạo của Đảng và lái nước ta theo con đường tư bản chủ nghĩa",
+      "C": "Thay đổi cơ cấu tổ chức hành chính và thiết lập các cơ quan quản lý mới",
+      "D": "Cải cách hệ thống giáo dục quốc dân và hiện đại hóa chương trình đào tạo.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đâu không phải là là cơ quan quân sự địa phương?",
+      "A": "Tổng cục Chính trị",
+      "B": "Ban chỉ huy quân sự cấp huyện",
+      "C": "Ban chỉ huy quân sự cấp xã",
+      "D": "Bộ chỉ huy quân sự cấp tỉnh",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Tham mưu cho cấp uỷ Đảng, chính quyền cấp xã lãnh đạo, chỉ đạo, quản lí, điều hành thực hiện nhiệm vụ quốc phòng, quân sự theo quy định của pháp luật\" là chức năng, nhiệm vụ chính của?",
+      "A": "Bộ Quốc phòng",
+      "B": "Bộ Tổng Tham mưu",
+      "C": "Ban chỉ huy quân sự cấp xã",
+      "D": "Tổng cục Chính trị",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Hệ thống bậc hàm của sĩ quan Quân đội nhân dân Việt Nam bao gồm bao nhiêu cấp, bậc?",
+      "A": "4 cấp, 16 bậc",
+      "B": "2 cấp, 8 bậc",
+      "C": "3 cấp, 12 bậc",
+      "D": "1 cấp, 4 bậc",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong hệ thống cấp bậc quân hàm của sĩ quan Quân đội nhân dân Việt Nam, cấp chuẩn đô đốc Hải quân tương đương với",
+      "A": "Thượng tướng",
+      "B": "Đại tướng",
+      "C": "Trung tướng",
+      "D": "Thiếu tướng",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam, sĩ quan có 3 cấp đó là cấp Úy, cấp Tá và cấp tướng. Mỗi cấp có mấy bậc?",
+      "A": "4 bậc",
+      "B": "6 bậc",
+      "C": "5 bậc",
+      "D": "3 bậc",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lực lượng vũ trang địa phương trong thời bình chủ động xây dựng lực lượng như thế nào",
+      "A": "Phát triển kinh tế quốc phòng, tăng nguồn thu ngân sách và đầu tư vào công nghiệp quân sự",
+      "B": "Tăng cường biên chế đơn vị, mua sắm vũ khí hiện đại và xây dựng cơ sở vật chất kiên cố",
+      "C": "Mở rộng tuyển quân hàng năm, đào tạo chuyên sâu quân sự và nâng cao trình độ văn hóa cho bộ đội",
+      "D": "Hùng mạnh về tổ chức, huấn luyện giỏi và duy trì sẵn sàng chiến đấu cao để bảo vệ Tổ quốc",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Việc \"diễn biến hòa bình\" làm đối phương mâu thuẫn nội bộ suy yếu từ bên trong chứng tỏ",
+      "A": "Chiến lược này tấn công vào nền tảng tư tưởng và sự đoàn kết xã hội",
+      "B": "Chiến lược này mang lại lợi ích kinh tế cho một bộ phận dân cư",
+      "C": "Chiến lược này giúp cải thiện đời sống vật chất của người dân",
+      "D": "Chiến lược này chỉ tác động đến các vấn đề bề nổi không ảnh hưởng sâu xa",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong thời bình, lực lượng vũ trang địa phương đi đầu trong nhiệm vụ nào",
+      "A": "Xây dựng cơ sở hạ tầng kinh tế và phát triển các khu công nghiệp tập trung trên địa bàn",
+      "B": "Tuyên truyền vận động nhân dân thực hiện chính sách dân số và kế hoạch hóa gia đình",
+      "C": "Tổ chức các phong trào văn hóa văn nghệ và xây dựng đời sống tinh thần cho nhân dân",
+      "D": "Phòng chống và giảm nhẹ thiên tai, giữ gìn an ninh chính trị và trật tự an toàn xã hội",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đánh địch nhỏ lẻ rộng khắp thường xuyên liên tục tạo ra thế trận như thế nào trên chiến trường",
+      "A": "Thế bám trụ kiên cường, thế phối hợp chặt chẽ giữa các lực lượng và thế sẵn sàng chiến đấu cao",
+      "B": "Thế chủ động tiến công, thế tập trung lực lượng đánh điểm và thế cơ động linh hoạt trên địa bàn",
+      "C": "Thế vây khốn địch toàn diện, thế chặn đánh địch trên các hướng và thế phòng thủ kiên cố làng xã",
+      "D": "Thế tiến công liên tục, thế xen kẽ cài răng lược, thế uy hiếp địch khắp nơi buộc địch phân tán đối phó",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Khi thấy có hành vi xuyên tạc lịch sử trên mạng xã hội, học sinh nên làm gì",
+      "A": "Chia sẻ thông tin với bạn bè người thân để cùng nhau tẩy chay những người có hành vi xuyên tạc lịch sử",
+      "B": "Kịp thời phản ánh với nhà trường và chính quyền địa phương để có biện pháp xử lý phù hợp kịp thời",
+      "C": "Tự mình lên tiếng tranh luận bác bỏ quan điểm sai trái và tuyên truyền quan điểm đúng đắn cho mọi người",
+      "D": "Hẹn gặp những người có quan điểm sai trái và tuyên truyền quan điểm đúng đắn cho họ hiểu để thực hiện tốt háp luật Việt Nam.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Phong trào \"Ba sẵn sàng\" của thanh niên Thái Bình tháng 8/1964 có nội dung gì",
+      "A": "Thanh niên sẵn sàng lên đường, sẵn sàng đánh giặc và sẵn sàng hy sinh vì độc lập tự do của dân tộc",
+      "B": "Người lên đường chiến đấu, người ở lại hậu phương thi đua sản xuất dưới bom đạn của địch",
+      "C": "Sẵn sàng nhập ngũ, sẵn sàng lao động sản xuất và sẵn sàng chiến đấu bảo vệ làng xã quê hương",
+      "D": "Người đi bộ đội, người tham gia dân quân và người làm công tác hậu cần tiếp tế cho tiền tuyến",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lực lượng vũ trang địa phương phát triển cả về số lượng và chất lượng là do yếu tố nào",
+      "A": "Sự lãnh đạo sáng suốt của Đảng và sự chỉ huy điều hành chặt chẽ của chính quyền địa phương",
+      "B": "Sự hỗ trợ về vũ khí trang bị từ bộ đội chủ lực và viện trợ quân sự từ các nước xã hội chủ nghĩa",
+      "C": "Sự đầu tư của Nhà nước về cơ sở vật chất và các chương trình đào tạo quân sự chuyên nghiệp",
+      "D": "Sự phát triển của khoa học công nghệ quân sự và khả năng sản xuất vũ khí trong nước ngày càng tăng",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Dân quân tự vệ có chức năng vừa lao động sản xuất vừa chiến đấu thể hiện điều gì",
+      "A": "Là lực lượng dự bị được huy động khi có chiến tranh để bổ sung cho bộ đội chủ lực tác chiến",
+      "B": "Là lực lượng hậu cần chuyên trách đảm bảo nhu yếu phẩm và tiếp tế cho các đơn vị quân đội",
+      "C": "Là lực lượng thường trực chuyên nghiệp được trang bị vũ khí hiện đại để bảo vệ an ninh địa phương",
+      "D": "Là lực lượng chiến lược của chiến tranh nhân dân làm nòng cốt phong trào toàn dân đánh giặc.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam, cấp hiệu của cấp Tá có mấy gạch ngang?",
+      "A": "01 gạch ngang",
+      "B": "03 gạch ngang",
+      "C": "02 gạch ngang",
+      "D": "Không có gạch ngang",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam cấp hiệu của Binh nhì có",
+      "A": "02 vạch hình chữ V",
+      "B": "03 vạch hình chữ V",
+      "C": "04 vạch hình chữ V",
+      "D": "01 vạch hình chữ V",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Tham mưu, hướng dẫn và thực hiện quản lí hành chính về trật tự xã hội; thực hiện các biện pháp nghiệp vụ để phục vụ công tác phòng ngừa, phát hiện, đấu tranh chống tội phạm và các hành vi vi phạm pháp luật theo quy định của pháp luật\" là chức năng, nhiệm vụ của?",
+      "A": "Cục Cảnh sát hình sự",
+      "B": "Cục Cảnh sát quản lí hành chính về trật tự xã hội",
+      "C": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+      "D": "Cục Cảnh sát điều tra tội phạm về ma tuý",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Tham mưu, hướng dẫn và thực hiện quản lí nhà nước về phòng cháy, chữa cháy; thực hiện các biện pháp nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định\" là chức năng, nhiệm vụ của?",
+      "A": "Cục Cảnh sát hình sự",
+      "B": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+      "C": "Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+      "D": "Cục Cảnh sát điều tra tội phạm về ma tuý",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Bộ đội biên phòng có vai trò chủ yếu trong nhiệm vụ nào",
+      "A": "Tuần tra canh gác bảo vệ các cơ quan trọng yếu và tham gia xây dựng kinh tế khu vực nội địa",
+      "B": "Phòng chống tội phạm ma túy xuyên biên giới và thực hiện nhiệm vụ điều tra hình sự chuyên sâu",
+      "C": "Quản lý, bảo vệ biên giới quốc gia và khu vực biên giới, sẵn sàng chiến đấu chống xâm lược",
+      "D": "Bảo vệ an ninh chính trị trong các đô thị lớn và tham gia giữ gìn trật tự an toàn xã hội",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lực lượng vũ trang địa phương phát huy vai trò gì trong chiến tranh nhân dân",
+      "A": "Làm lực lượng dự bị chiến lược, sẵn sàng bổ sung cho bộ đội chủ lực khi có yêu cầu tác chiến",
+      "B": "Làm lực lượng tuyên truyền binh vận, vận động chiến sĩ địch đầu hàng và trở về với nhân dân",
+      "C": "Làm lực lượng hậu cần tiếp tế, đảm bảo lương thực thực phẩm và vũ khí đạn dược cho tiền tuyến",
+      "D": "Làm nòng cốt cho toàn dân đánh giặc, là lực lượng cơ động chủ yếu trên địa bàn địa phương",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Các thế lực thù địch sử dụng tiền vật chất để",
+      "A": "Đầu tư vào các dự án phát triển kinh tế xã hội ở vùng sâu vùng xa",
+      "B": "Tài trợ cho các hoạt động văn hóa nghệ thuật và bảo tồn di sản dân tộc",
+      "C": "Kích động mua chuộc lôi kéo quần chúng nhằm gây áp lực với chính quyền",
+      "D": "Hỗ trợ các chương trình xóa đói giảm nghèo và phát triển cộng đồng bền vững",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong giai đoạn chuẩn bị bạo loạn lật đổ các thế lực thù địch",
+      "A": "Xây dựng tổ chức phản động ở nước ngoài và tập hợp phần tử bất mãn trong nước",
+      "B": "Hỗ trợ phát triển các tổ chức phi chính phủ hoạt động từ thiện trong nước",
+      "C": "Thúc đẩy hợp tác quốc tế về giáo dục và đào tạo nguồn nhân lực chất lượng cao",
+      "D": "Tổ chức các diễn đàn học thuật để thảo luận về cải cách chính trị xã hội",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Âm mưu của bạo loạn lật đổ hướng tới việc",
+      "A": "Tăng cường vai trò của các tổ chức xã hội dân sự trong quản lý địa phương",
+      "B": "Thúc đẩy cải cách hành chính công và nâng cao chất lượng dịch vụ công",
+      "C": "Xây dựng hệ thống chính quyền địa phương mới với cơ cấu tổ chức hiệu quả hơn",
+      "D": "Gây rối loạn an ninh chính trị và lật đổ chính quyền ở địa phương hoặc Trung ương",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Tham mưu, hướng dẫn và tổ chức thực hiện bảo đảm trật tự, an toàn giao thông đường bộ, đường sắt và đường thuỷ nội địa; phòng ngừa, đấu tranh với các loại tội phạm và vi phạm trật tự, an toàn xã hội trên các tuyến giao thông theo quy định\" là chức năng, nhiệm vụ của?",
+      "A": "Cục Cảnh sát hình sự",
+      "B": "Cục Cảnh sát điều tra tội phạm về ma tuý",
+      "C": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+      "D": "Cục Cảnh sát giao thông",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Tham mưu và thực hiện công tác cảnh vệ để bảo đảm an toàn tuyệt đối cho cán bộ lãnh đạo cấp cao của Đảng và Nhà nước, khách quốc tế đến thăm và làm việc tại Việt Nam, các khu vực trọng yếu và các sự kiện đặc biệt quan trọng. Bộ Tư lệnh Cảnh sát cơ động. Tham mưu và thực hiện biện pháp vũ trang bảo vệ an ninh, giữ gìn trật tự, an toàn xã hội\" là chức năng, nhiệm vụ của?",
+      "A": "Cục Cảnh sát điều tra tội phạm về ma tuý",
+      "B": "Cục Cảnh sát hình sự",
+      "C": "Bộ Tư lệnh Cảnh vệ",
+      "D": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trên lĩnh vực chính trị các thế lực thù địch nhằm",
+      "A": "Phát triển các tổ chức xã hội dân sự và mở rộng các hoạt động từ thiện",
+      "B": "Củng cố vai trò điều hành của Nhà nước và tăng cường quyền lực địa phương",
+      "C": "Xóa bỏ vai trò lãnh đạo của Đảng và tiến tới thực hiện đa nguyên chính trị",
+      "D": "Cải thiện hệ thống hành chính công và nâng cao hiệu quả quản lý nhà nước",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Khi tiến hành bạo loạn lật đổ các đối tượng cầm đầu",
+      "A": "Kích động dụ dỗ lôi kéo nhân dân tụ tập biểu tình và cưỡng ép chống chính quyền",
+      "B": "Vận động quần chúng tham gia xây dựng nông thôn mới và đô thị văn minh",
+      "C": "Khuyến khích nhân dân tham gia các hoạt động phát triển kinh tế cộng đồng",
+      "D": "Tổ chức các cuộc đối thoại hòa bình để tìm kiếm giải pháp cho vấn đề xã hội",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Việc xuyên tạc sự mất đoàn kết trong nội bộ Đảng và Chính phủ nhằm",
+      "A": "Tăng cường sự minh bạch trong hoạt động của các cơ quan nhà nước",
+      "B": "Gây hoang mang nghi ngờ và giảm sút niềm tin của nhân dân đối với lãnh đạo",
+      "C": "Khuyến khích các cuộc đối thoại công khai giữa lãnh đạo và nhân dân",
+      "D": "Thúc đẩy cải cách thể chế và nâng cao hiệu quả quản lý hành chính công",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Hằng năm lực lượng dự bị động viên được tập trung để làm gì theo chương trình thống nhất",
+      "A": "Kiểm tra sẵn sàng động viên và huấn luyện quân sự để bổ sung cho lực lượng thường trực khi cần",
+      "B": "Tham gia diễn tập chiến đấu phòng thủ và xây dựng công sự kiên cố tại các địa bàn chiến lược",
+      "C": "Học tập nâng cao trình độ chuyên môn và tham gia các khóa bồi dưỡng kiến thức quốc phòng",
+      "D": "Thực hiện nghĩa vụ lao động công ích và xây dựng cơ sở hạ tầng phục vụ phát triển kinh tế",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Truyền thống tự lực tự cường của lực lượng vũ trang địa phương giúp họ làm được gì",
+      "A": "Huy động nguồn lực bên ngoài, nhận viện trợ quốc tế và tăng cường hợp tác với các nước bạn",
+      "B": "Xây dựng cơ sở vật chất, phát triển kinh tế địa phương và tạo nguồn thu cho ngân sách nhà nước",
+      "C": "Phát huy sức mạnh tại chỗ, chủ động đánh địch làm tiêu hao tiêu diệt địch và giải phóng địa phương",
+      "D": "Tăng cường huấn luyện quân sự, nâng cao trình độ chuyên môn và khả năng sử dụng vũ khí hiện đại",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong thời bình, lực lượng vũ trang địa phương chủ động phát hiện ngăn chặn điều gì",
+      "A": "Các hoạt động buôn lậu xuyên biên giới để đảm bảo nguồn thu ngân sách và phát triển kinh tế địa phương",
+      "B": "Vi phạm an toàn giao thông và trật tự đô thị để nâng cao ý thức chấp hành pháp luật của người dân",
+      "C": "Tệ nạn xã hội và tội phạm ma túy để xây dựng môi trường văn hóa lành mạnh cho thanh thiếu niên",
+      "D": "Âm mưu xâm lược của địch để góp phần bảo vệ Tổ quốc từ sớm, từ xa trước khi xảy ra chiến tranh",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Phủ nhận bản chất khoa học của chủ nghĩa Mác-Lênin tư tưởng Hồ Chí Minh nhằm",
+      "A": "Khuyến khích nghiên cứu các học thuyết chính trị đa dạng hơn trên thế giới",
+      "B": "Thúc đẩy cải cách tư duy và cập nhật lý luận phù hợp thời đại mới",
+      "C": "Phá vỡ nền tảng tư tưởng và làm lung lay niềm tin vào đường lối của Đảng",
+      "D": "Tạo điều kiện cho các cuộc tranh luận tự do về lý luận chính trị.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Thực hiện nhiệm vụ bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, đấu tranh phòng chống tội phạm và vi phạm pháp luật, làm nòng cốt trong xây dựng phong trào toàn dân bảo vệ an ninh Tổ quốc ở địa bàn xã, thị trấn\" là chức năng, nhiệm vụ của?",
+      "A": "Cục Cảnh sát hình sự",
+      "B": "Công an cấp xã",
+      "C": "Cục Cảnh sát điều tra tội phạm về ma tuý",
+      "D": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong Công an nhân dân Việt Nam cấp bậc hàm của sĩ quan nghiệp vụ có",
+      "A": "Ba cấp, mười sáu bậc",
+      "B": "Ba cấp, mười bậc",
+      "C": "Ba cấp, mười hai bậc",
+      "D": "Ba cấp, mười bốn bậc",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cấp hiệu của Quân đội nhân dân Việt Nam là",
+      "A": "Thể hiện tính thống nhất và nhiệm vụ của từng quân, binh chủng trong Quân đội nhân dân Việt Nam",
+      "B": "Biểu tượng quân chủng, binh chủng; biển tên, logo",
+      "C": "Biểu tượng của Quân đội nhân dân Việt Nam",
+      "D": "Biểu trưng thể hiện cấp bậc trong ngạch quân sự của sĩ quan, quân nhân chuyên nghiệp, học viên, hạ sĩ quan, binh sĩ trong Quân đội nhân dân Việt Nam",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Phù hiệu của Quân đội nhân dân Việt Nam là",
+      "A": "Thể hiện tính thống nhất và nhiệm vụ của từng quân, binh chủng trong Quân đội nhân dân Việt Nam",
+      "B": "Biểu tượng của Quân đội nhân dân Việt Nam",
+      "C": "Biểu tượng quân chủng, binh chủng",
+      "D": "Biểu trưng thể hiện cấp bậc trong ngạch quân sự của sĩ quan, quân nhân chuyên nghiệp, học viên, hạ sĩ quan, binh sĩ trong Quân đội nhân dân Việt Nam",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lợi dụng đầu tư liên doanh để xóa bỏ vai trò chủ đạo của kinh tế nhà nước thể hiện",
+      "A": "Âm mưu làm mất công cụ kinh tế quan trọng để Đảng và Nhà nước điều tiết nền kinh tế",
+      "B": "Mở cửa kinh tế và thu hút đầu tư nước ngoài là chủ trương đúng đắn",
+      "C": "Xu hướng tư nhân hóa là cần thiết để nâng cao hiệu quả hoạt động kinh tế",
+      "D": "Kinh tế tư nhân là động lực tăng trưởng chính trong nền kinh tế thị trường",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "So sánh chiến lược \"diễn biến hòa bình\" với bạo loạn lật đổ cho thấy điểm khác biệt cốt lõi là",
+      "A": "\"Diễn biến hòa bình\" chỉ nhắm vào giới trẻ còn bạo loạn tác động đến mọi lứa tuổi",
+      "B": "\"Diễn biến hòa bình\" tập trung vào kinh tế còn bạo loạn tập trung vào quân sự",
+      "C": "\"Diễn biến hòa bình\" chủ yếu phi quân sự lâu dài còn bạo loạn sử dụng bạo lực trực tiếp",
+      "D": "\"Diễn biến hòa bình\" do nước ngoài thực hiện còn bạo loạn do lực lượng trong nước",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Giải pháp nâng cao đời sống nhân dân kết hợp chống tham nhũng nhằm",
+      "A": "Củng cố niềm tin của nhân dân vào Đảng và loại bỏ cơ sở xã hội cho \"diễn biến hòa bình\"",
+      "B": "Tạo điều kiện để nhân dân giàu có hơn không quan tâm đến chính trị",
+      "C": "Thực hiện các cam kết phát triển bền vững với các tổ chức quốc tế",
+      "D": "Thu hút sự chú ý của quốc tế và cải thiện hình ảnh đất nước trên trường quốc tế",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lực lượng vũ trang địa phương vừa chiến đấu vừa lao động sản xuất có ý nghĩa gì",
+      "A": "Phát triển kinh tế địa phương, đóng góp vào ngân sách nhà nước và xây dựng cơ sở hạ tầng chiến lược",
+      "B": "Rèn luyện ý chí chiến đấu, nâng cao thể lực sức khỏe và duy trì tinh thần lạc quan trong bộ đội",
+      "C": "Bảo đảm đời sống và kết hợp canh gác cảnh giới địch, tích cực sản xuất khi không có địch",
+      "D": "Tăng thu nhập cho bộ đội, nâng cao đời sống vật chất và tạo nguồn kinh phí cho hoạt động đơn vị.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong hệ thống cấp bậc quân hàm của sĩ quan Quân đội nhân dân Việt Nam, cấp phó đô đốc Hải quân tương đương với",
+      "A": "thượng tướng",
+      "B": "Đại tướng",
+      "C": "Trung tướng",
+      "D": "Thiếu tướng",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong hệ thống cấp bậc quân hàm của sĩ quan Quân đội nhân dân Việt Nam, cấp đô đốc Hải quân tương đương với",
+      "A": "Thiếu tướng",
+      "B": "Thượng tướng",
+      "C": "Trung tướng",
+      "D": "Đại tướng",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam, Binh sĩ có mấy bậc?",
+      "A": "2 bậc",
+      "B": "3 bậc",
+      "C": "5 bậc",
+      "D": "4 bậc",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam cấp hiệu của Hạ sĩ có",
+      "A": "04 gạch ngang",
+      "B": "02 gạch ngang",
+      "C": "01 gạch ngang",
+      "D": "03 gạch ngang",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam cấp hiệu của Trung sĩ có",
+      "A": "03 gạch ngang",
+      "B": "02 gạch ngang",
+      "C": "01 gạch ngang",
+      "D": "04 gạch ngang",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam cấp hiệu của Thượng sĩ có",
+      "A": "01 gạch ngang",
+      "B": "04 gạch ngang",
+      "C": "03 gạch ngang",
+      "D": "02 gạch ngang",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quân đội nhân dân Việt Nam cấp hiệu của Binh nhất có",
+      "A": "03 vạch hình chữ V",
+      "B": "02 vạch hình chữ V",
+      "C": "04 vạch hình chữ V",
+      "D": "01 vạch hình chữ V",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "\"Tham mưu, hướng dẫn và thực hiện các biện pháp nghiệp vụ để phòng ngừa, phát hiện, điều tra, xử lí các loại tội phạm về ma tuý\" là chức năng, nhiệm vụ của?",
+      "A": "Cục Cảnh sát hình sự",
+      "B": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+      "C": "Cục Cảnh sát điều tra tội phạm về ma tuý",
+      "D": "Công an xã, phường, thị trấn",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tiến hành chiến tranh nhân dân ở địa phương bao gồm hoạt động nào của các lực lượng",
+      "A": "Huấn luyện quân sự của dân quân tự vệ kết hợp với tuyên truyền vận động nhân dân thực hiện chính sách Đảng",
+      "B": "Xây dựng công sự phòng thủ của bộ đội địa phương kết hợp với phát triển kinh tế và cải thiện đời sống",
+      "C": "Tuần tra canh gác của công an nhân dân kết hợp với đấu tranh phòng chống tội phạm và tệ nạn xã hội",
+      "D": "Tác chiến của lực lượng vũ trang kết hợp chặt chẽ với đấu tranh chính trị, binh vận và văn hóa tư tưởng",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Truyền bá văn hóa tư sản để làm phai mờ bản sắc dân tộc cho thấy",
+      "A": "Giao lưu văn hóa quốc tế là xu thế tất yếu trong thời đại toàn cầu hóa",
+      "B": "Các thế lực thù địch muốn xóa bỏ căn cước văn hóa làm nền tảng tinh thần dân tộc",
+      "C": "Sự đa dạng văn hóa giúp làm phong phú thêm đời sống tinh thần của nhân dân",
+      "D": "Văn hóa phương Tây có nhiều giá trị tích cực cần được học hỏi và tiếp thu",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trên lĩnh vực kinh tế các thế lực thù địch lợi dụng các hoạt động để",
+      "A": "Hỗ trợ xây dựng cơ sở hạ tầng kinh tế và đầu tư vào các ngành ưu tiên",
+      "B": "Làm chệch hướng nền kinh tế thị trường định hướng xã hội chủ nghĩa của nước ta",
+      "C": "Phát triển các mô hình kinh tế tuần hoàn bền vững cho khu vực nông thôn",
+      "D": "Thúc đẩy chuyển giao công nghệ hiện đại cho các doanh nghiệp trong nước",
+      "True": "B"
+    }
+  ]
+}
