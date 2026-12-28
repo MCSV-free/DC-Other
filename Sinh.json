@@ -1,0 +1,287 @@
+{
+  "Mon": "Sinh học 12 — Tổng hợp 1/5 đề",
+  "QA": [
+    {
+      "type": "multiple_choice",
+      "Q": "Trong quy trình ứng dụng liệu pháp thay thế ti thể (kĩ thuật \"em bé ba cha mẹ\"): người (1) là người mẹ mắc bệnh ti thể (cho nhân trứng), người (2) là người hiến trứng khỏe mạnh (loại bỏ nhân, giữ tế bào chất chứa ti thể bình thường), người (3) là người bố (cho tinh trùng). Đứa trẻ (4) sinh ra từ quy trình này mang vật chất di truyền như thế nào?<br><i>[Hình: sơ đồ liệu pháp thay thế ti thể kết hợp nhân trứng (1), tế bào chất trứng hiến (2) và tinh trùng (3) tạo đứa trẻ (4)]</i>",
+      "A": "DNA nhân từ người (1) và (3); DNA ti thể từ người (2).",
+      "B": "DNA nhân từ người (2) và (3); DNA ti thể từ người (1).",
+      "C": "DNA nhân từ người (1) và (2); DNA ti thể từ người (3).",
+      "D": "Cả DNA nhân và DNA ti thể đều chỉ từ người (1) và (3).",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ở một loài động vật, xét một gene có 2 allele là B và b. Các kiểu gene được kí hiệu là: (1) XᴮY; (2) XᴮYᵇ; (3) XYᴮ; (4) XᵇYᴮ. Kiểu gene nào biểu diễn gene nằm ở vùng không tương đồng trên NST giới tính Y và gene nằm ở vùng tương đồng trên NST X và Y?",
+      "A": "(3) và (2), (4).",
+      "B": "(1) và (3).",
+      "C": "(2) và (4).",
+      "D": "(3) và (1).",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Quy luật liên kết gene và hoán vị gene được phát hiện từ các thí nghiệm trên ruồi giấm của nhà khoa học nào?",
+      "A": "G. J. Mendel.",
+      "B": "T. H. Morgan.",
+      "C": "F. Griffith.",
+      "D": "A. Weismann.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đặc điểm nào sau đây thể hiện tính phổ biến của mã di truyền?",
+      "A": "Tất cả các loài sinh vật (trừ một vài ngoại lệ) đều dùng chung một bộ mã di truyền.",
+      "B": "Có 61 bộ ba mã hóa cho 20 loại amino acid.",
+      "C": "Mã di truyền được đọc từ một điểm xác định theo từng bộ ba nucleotide.",
+      "D": "Bộ ba AUG có chức năng mã hóa mở đầu và amino acid methionine.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Hiện tượng các gene nằm trên cùng một nhiễm sắc thể di truyền cùng nhau gọi là",
+      "A": "phân li độc lập.",
+      "B": "liên kết gene.",
+      "C": "tương tác gene.",
+      "D": "di truyền ngoài nhân.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đối tượng nghiên cứu chủ yếu giúp Mendel phát hiện ra các quy luật di truyền cơ bản là loài sinh vật nào?",
+      "A": "Ruồi giấm (Drosophila melanogaster).",
+      "B": "Đậu Hà Lan (Pisum sativum).",
+      "C": "Cây hoa phấn (Mirabilis jalapa).",
+      "D": "Vi khuẩn E. coli.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Việc lập bản đồ di truyền mang lại ý nghĩa nào sau đây trong nghiên cứu và thực tiễn?",
+      "A": "Xác định vị trí tương đối của các gene trên nhiễm sắc thể và dự đoán kết quả lai.",
+      "B": "Loại bỏ hoàn toàn mọi đột biến gene phát sinh trong tự nhiên.",
+      "C": "Xác định trình tự từng cặp nucleotide trong toàn bộ hệ gene.",
+      "D": "Tạo ra các loài sinh vật mới không cần qua sinh sản hữu tính.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong công tác chọn giống và y học, bản đồ di truyền có ý nghĩa",
+      "A": "làm thay đổi bộ nhiễm sắc thể đặc trưng của loài.",
+      "B": "giúp rút ngắn thời gian chọn giống và hỗ trợ chẩn đoán các bệnh di truyền ở người.",
+      "C": "đảm bảo 100% thế hệ sau không mang allele lặn gây bệnh.",
+      "D": "biến các tính trạng số lượng thành tính trạng chất lượng.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tính thoái hóa của mã di truyền là hiện tượng",
+      "A": "một bộ ba mã hóa cho nhiều loại amino acid.",
+      "B": "nhiều bộ ba cùng mang thông tin quy định cấu trúc của một loại amino acid.",
+      "C": "một bộ ba chỉ mã hóa cho một loại amino acid duy nhất.",
+      "D": "tất cả các loài sinh vật đều dùng chung một bộ mã di truyền.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tính đặc hiệu của mã di truyền được hiểu là",
+      "A": "nhiều bộ ba khác nhau cùng mã hóa cho một loại amino acid.",
+      "B": "mã di truyền được đọc liên tục từ một điểm xác định, không gối lên nhau.",
+      "C": "một bộ ba chỉ mang thông tin quy định cấu trúc của một loại amino acid.",
+      "D": "mọi loài sinh vật đều sử dụng chung một bảng mã di truyền.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ở ruồi giấm, cặp nhiễm sắc thể giới tính của giới đực và giới cái lần lượt là",
+      "A": "ZZ và ZW.",
+      "B": "XX và XY.",
+      "C": "XY và XX.",
+      "D": "XO và XX.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ở một loài thực vật, người ta phát hiện một dạng đột biến làm xuất hiện các sọc trắng trên nền lá xanh. Khi lấy hạt phấn của cây lá xanh bình thường thụ phấn cho noãn của cây lá sọc trắng xanh thì đời con F1 thu được gồm cả cây lá xanh, cây lá trắng và cây lá sọc trắng xanh. Giải thích nào sau đây là hợp lí nhất?",
+      "A": "Gene quy định màu lá nằm trên NST thường nên tạo ra nhiều kiểu hình khác nhau ở đời con.",
+      "B": "Hạt phấn của cây bố mang gene đột biến làm ức chế tổng hợp diệp lục ở một số hạt của cây mẹ.",
+      "C": "Tế bào trứng của mẹ chứa đồng thời ti thể bình thường và ti thể đột biến phân chia ngẫu nhiên về các giao tử.",
+      "D": "Điều kiện ánh sáng khác nhau trong quá trình gieo hạt đã làm thay đổi mức độ biểu hiện của màu lá.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ở gà và cá, cặp nhiễm sắc thể giới tính của giới đực và giới cái lần lượt là",
+      "A": "ZZ và ZW.",
+      "B": "ZW và ZZ.",
+      "C": "XY và XX.",
+      "D": "XX và XY.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trên sơ đồ cặp nhiễm sắc thể giới tính XY ở người, các vùng được kí hiệu I, II, III (trên NST X) và IV, V, VI (trên NST Y). Gene nằm ở vùng không tương đồng trên NST Y và vùng không tương đồng trên NST X lần lượt thuộc các vùng nào?<br><i>[Hình: sơ đồ cặp NST XY gồm các vùng I, II, III trên X và IV, V, VI trên Y; II và V là vùng không tương đồng]</i>",
+      "A": "Vùng V và vùng II.",
+      "B": "Vùng II và vùng V.",
+      "C": "Vùng I, IV và vùng III, VI.",
+      "D": "Vùng V và vùng I, III.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Để kiểm tra hiệu quả gây đột biến đa bội ở củ hành ta (2n = 16) bằng dung dịch colchicine 0,1%, một học sinh thực hiện các thao tác làm tiêu bản tạm thời đỉnh sinh trưởng rễ hành:<br>(1) Soi tiêu bản dưới kính hiển vi ở vật kính 10x tìm tế bào kì giữa, sau đó chuyển sang vật kính 40x đếm NST.<br>(2) Nhỏ 1–2 giọt thuốc nhuộm Orcein acetic lên mẫu vật, để yên 15–20 phút.<br>(3) Đặt đầu rễ đã nhuộm lên phiến kính, cắt bỏ phần rễ già, đậy lá kính và ấn nhẹ qua giấy thấm.<br>(4) Ngâm chóp rễ vào dung dịch HCl 1N ở 60°C trong 5–7 phút để làm mềm mô, rồi rửa sạch.<br>(5) Cắt lấy chóp rễ hành dài 1–1,5 cm, ngâm vào dung dịch Carnoy trong 24 giờ rồi rửa bằng cồn 70%.<br>Trình tự đúng của quy trình trên là",
+      "A": "(5) → (4) → (2) → (3) → (1).",
+      "B": "(5) → (2) → (4) → (3) → (1).",
+      "C": "(4) → (5) → (2) → (3) → (1).",
+      "D": "(5) → (4) → (3) → (2) → (1).",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Quy luật phân li và quy luật phân li độc lập được phát hiện từ các thí nghiệm trên đậu Hà Lan của nhà khoa học nào sau đây?",
+      "A": "T. H. Morgan.",
+      "B": "J. Monod và F. Jacob.",
+      "C": "G. J. Mendel.",
+      "D": "J. Watson và F. Crick.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Sự trao đổi chéo giữa hai chromatid khác nguồn gốc trong cặp NST tương đồng dẫn đến tổ hợp lại các gene gọi là",
+      "A": "đột biến chuyển đoạn.",
+      "B": "liên kết gene hoàn toàn.",
+      "C": "hoán vị gene.",
+      "D": "đột biến lặp đoạn.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Morgan đã lựa chọn đối tượng nào sau đây để tiến hành các thí nghiệm nghiên cứu di truyền?",
+      "A": "Đậu Hà Lan.",
+      "B": "Cây ngô.",
+      "C": "Ruồi giấm.",
+      "D": "Cây khoai tây.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nhà khoa học đầu tiên vận dụng toán xác suất thống kê để phân tích kết quả các thế hệ lai trong nghiên cứu di truyền là",
+      "A": "G. J. Mendel.",
+      "B": "T. H. Morgan.",
+      "C": "C. Correns.",
+      "D": "H. de Vries.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Lĩnh vực kết hợp kiến thức di truyền học với y học để chẩn đoán, dự đoán nguy cơ mắc bệnh di truyền và đưa ra lời khuyên cho gia đình là khái niệm",
+      "A": "di truyền học quần thể.",
+      "B": "di truyền học tiến hóa.",
+      "C": "di truyền y học (tư vấn di truyền).",
+      "D": "công nghệ gene.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Phép lai nào đã được Mendel tiến hành nhằm kiểm chứng giả thuyết về sự phân li của các nhân tố di truyền?",
+      "A": "Lai thuận nghịch.",
+      "B": "Lai phân tích.",
+      "C": "Lai khác loài.",
+      "D": "Tự thụ phấn bắt buộc.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Phát biểu nào sau đây đúng khi nói về tính liên tục của mã di truyền?",
+      "A": "Mã di truyền được đọc từ một điểm xác định, gối lên nhau từng cặp nucleotide.",
+      "B": "Mã di truyền được đọc từ một điểm xác định, liên tục theo từng bộ ba, không gối lên nhau.",
+      "C": "Các bộ ba mã hóa được đọc ngẫu nhiên từ bất kì vị trí nào trên phân tử mRNA.",
+      "D": "Giữa hai bộ ba liên tiếp luôn có một nucleotide đóng vai trò dấu phẩy ngăn cách.",
+      "True": "B"
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Khi nghiên cứu về cơ chế di truyền liên kết với giới tính ở các loài sinh vật (ruồi giấm, người), xét các nhận định sau:",
+      "questions": [
+        {
+          "text": "Ở các loài sinh vật có cơ chế xác định giới tính XX/XY, gene nằm trên vùng không tương đồng của NST Y được di truyền từ bố cho tất cả con trai (di truyền thẳng).",
+          "correct": true
+        },
+        {
+          "text": "Ở ruồi giấm, khi giảm phân bình thường, giới cái tạo hai loại giao tử mang NST giới tính X và Y với tỉ lệ ngang nhau, còn giới đực chỉ tạo một loại giao tử mang NST X.",
+          "correct": false
+        },
+        {
+          "text": "Ở người, bệnh mù màu đỏ - lục do allele lặn nằm trên vùng không tương đồng của NST X quy định. Nếu một phụ nữ mắc bệnh mù màu kết hôn với một người đàn ông có thị lực bình thường thì 100% con trai của họ mắc bệnh mù màu, còn 100% con gái có thị lực bình thường (mang allele bệnh).",
+          "correct": true
+        },
+        {
+          "text": "Nếu một người đàn ông mắc bệnh mù màu kết hôn với một người phụ nữ có thị lực bình thường nhưng mang allele gây bệnh thì xác suất sinh con trai bị bệnh là 50% và xác suất sinh con gái bị bệnh là 50%.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "true_false_set",
+      "Q": "Tại các vùng từng bị nhiễm chất độc hóa học dioxin và thuốc diệt cỏ 2,4-D, tỉ lệ trẻ em sinh ra mang các bất thường về bộ nhiễm sắc thể (NST) cao hơn rõ rệt so với mức trung bình của cộng đồng. Nhiều trường hợp ghi nhận trẻ mắc hội chứng Down (có 3 NST số 21) hoặc hội chứng Edwards (có 3 NST số 18). Xét các nhận định sau:",
+      "questions": [
+        {
+          "text": "Hội chứng Down (3 NST số 21) và hội chứng Edwards (3 NST số 18) ở người đều thuộc dạng đột biến cấu trúc nhiễm sắc thể.",
+          "correct": false
+        },
+        {
+          "text": "Hội chứng Down và hội chứng Edwards được nhắc đến ở trên đều là ví dụ minh họa cho đột biến lệch bội dạng thể ba (2n - 1).",
+          "correct": false
+        },
+        {
+          "text": "So với đột biến mất đoạn lớn trên cánh dài NST số 22, đột biến lặp đoạn nhỏ ở cùng NST này luôn có lợi cho sinh vật vì làm tăng thêm bản sao của các gene nên giúp tăng cường sản phẩm protein phục vụ hoạt động sống của tế bào.",
+          "correct": false
+        },
+        {
+          "text": "Đột biến lặp đoạn nhỏ trên vai dài NST số 22 làm gia tăng số lượng bản sao của các gene nên có thể làm tăng cường hoặc giảm bớt mức biểu hiện của tính trạng do gây mất cân bằng hệ gene.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "short_answer",
+      "Q": "Ba loài thực vật có quan hệ họ hàng gần gũi kí hiệu là loài A (2n = 18), loài B (2n = 16) và loài C (2n = 24). Các cây lai giữa loài A và loài B được đa bội hóa tạo ra loài D. Các cây lai giữa loài C và loài D được đa bội hóa tạo ra loài E. Theo lí thuyết, bộ nhiễm sắc thể của loài E có bao nhiêu NST?",
+      "correctAnswer": "58"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Cho các bước trong quy trình thí nghiệm nghiên cứu quy luật di truyền của Mendel trên cây đậu Hà Lan:<br>1. Tạo các dòng thuần chủng về từng tính trạng bằng cách cho cây tự thụ phấn qua nhiều thế hệ.<br>2. Đề xuất giả thuyết giải thích kết quả và tiến hành thí nghiệm chứng minh giả thuyết.<br>3. Sử dụng toán xác suất để thống kê và phân tích số liệu thu được từ phép lai.<br>4. Lai các dòng thuần chủng khác nhau về một hoặc vài cặp tính trạng tương phản rồi theo dõi, thu thập số liệu ở F1, F2, F3.<br>Hãy viết liền các số tương ứng với trình tự đúng của các bước.",
+      "correctAnswer": "1432"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Trong sơ đồ cấu trúc siêu hiển vi của nhiễm sắc thể ở sinh vật nhân thực, chú thích có đường kính 10nm?<br><i>[Hình: sơ đồ các mức độ xoắn của NST sinh vật nhân thực gồm DNA xoắn kép 2nm, sợi cơ bản 10nm và các mức xoắn cao hơn]</i>",
+      "correctAnswer": "sợi cơ bản"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Một loài sinh vật có bộ nhiễm sắc thể lưỡng bội 2n = 14. Theo lí thuyết, số nhóm gene liên kết của loài này là bao nhiêu?",
+      "correctAnswer": "7"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Nếu tần số hoán vị giữa 2 gene là 35% thì khoảng cách tương đối giữa 2 gene này trên nhiễm sắc thể là bao nhiêu cM?",
+      "correctAnswer": "35"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Ở ruồi giấm, xét 1 gene nằm ở vùng không tương đồng trên NST giới tính X có 2 allele D (mắt đỏ) trội hoàn toàn so với d (mắt trắng). (1) XᴰY; (2) XᵈY; (3) XᴰXᴰ; (4) XᴰXᵈ; (5) XᵈXᵈ. Kiểu gene của ruồi cái mắt đỏ tương ứng với số mấy? (Đáp án ngăn cách bởi dấu phẩy)",
+      "correctAnswer": "3, 4"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Quan sát bảng mô tả các dạng đột biến cấu trúc NST (mỗi chữ cái là một gene):<br>Dạng 1: ABCDEFGH và MNOPQR → MNOCDEFGH và ABPQR.<br>Dạng 2: ABCDEFGH → ABCBCDEFGH.<br>Dạng 3: ABCDEFGH → ABCEFGH.<br>Dạng 4: ABCDEFGH → ADCBEFGH.<br>Hãy gọi tên dạng đột biến: Đảo đoạn; Chuyển đoạn; Lặp đoạn; Mất đoạn.",
+      "correctAnswer": "Chuyển đoạn, Lặp đoạn, Mất đoạn, Đảo đoạn"
+    },
+    {
+      "type": "short_answer",
+      "Q": "Khi nghiên cứu về tính trạng khối lượng hạt của 4 giống lúa (g/1000 hạt), thu được kết quả: Giống 1 (360 – 210); Giống 2 (290 – 245); Giống 3 (340 – 235); Giống 4 (tối đa 315 – tối thiểu 265). Trong 4 giống lúa trên, giống nào có mức phản ứng rộng nhất và giống nào có mức phản ứng hẹp nhất? (Đáp án ngăn cách bởi dấu phẩy)",
+      "correctAnswer": "Giống 1, Giống 2"
+    }
+  ]
+}
